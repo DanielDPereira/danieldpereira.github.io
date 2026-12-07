@@ -218,7 +218,7 @@ FILTER_CATEGORY_LABELS = {
     "Web": "Web",
     "Desktop": "Desktop",
     "Ferramentas": "Ferramentas",
-    "Fatec": "Fatec",
+    "API": "APIs Fatec",
 }
 # Tecnologias oferecidas no filtro (ordem de exibição); só aparecem se houver projetos suficientes
 TECH_FILTER_WHITELIST = ["Python", "Java", "JavaScript", "TypeScript", "React", "Node.js", "FastAPI", "n8n", "Ollama", "MySQL"]

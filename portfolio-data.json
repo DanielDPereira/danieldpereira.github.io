@@ -675,8 +675,7 @@
             "longDescription": "Projeto acadêmico de POO e desenvolvimento web da Fatec SJC que evoluiu em três entregas: AV1 — aplicação apenas em linha de comando (TypeScript/Node.js); AV2 — apenas front-end (React, com dados simulados); AV3 — versão completa e destaque do projeto: front-end React + TypeScript + Vite + Tailwind, API REST em Express com Prisma ORM e MySQL, autenticação JWT, controle de acesso por perfil (administrador, engenheiro e operador), documentação Swagger, ambiente Docker e suíte de testes. Gerencia aeronaves, inventário de peças, etapas de produção com alocação de funcionários, inspeções/testes e geração de relatórios.",
             "category": "Projeto Acadêmico",
             "filterCategories": [
-                "Web",
-                "Fatec"
+                "Web"
             ],
             "year": "2026",
             "status": "Concluído",
@@ -824,8 +823,7 @@
             "longDescription": "Aplicação desktop robusta desenvolvida em Java como estudo de Programação Orientada a Objetos (POO). Implementa padrão CRUD completo, arquitetura em camadas (DAO), interface gráfica moderna em JavaFX e armazenamento seguro de credenciais com BCrypt e banco MySQL.",
             "category": "Projeto Acadêmico",
             "filterCategories": [
-                "Desktop",
-                "Fatec"
+                "Desktop"
             ],
             "year": "2026",
             "status": "Concluído",
@@ -1013,7 +1011,7 @@
             "filterCategories": [
                 "Web",
                 "IA",
-                "Fatec"
+                "API"
             ],
             "year": "2026",
             "status": "Concluído",
@@ -1053,7 +1051,7 @@
                 "Web",
                 "IA",
                 "Dados",
-                "Fatec"
+                "API"
             ],
             "year": "2026",
             "status": "Concluído",
@@ -1087,7 +1085,7 @@
             "category": "Projeto Acadêmico",
             "filterCategories": [
                 "Desktop",
-                "Fatec"
+                "API"
             ],
             "year": "2025",
             "status": "Concluído",
@@ -1121,7 +1119,7 @@
             "category": "Projeto Acadêmico",
             "filterCategories": [
                 "Web",
-                "Fatec"
+                "API"
             ],
             "year": "2025",
             "status": "Concluído",
