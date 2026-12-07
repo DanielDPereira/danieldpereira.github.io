@@ -306,7 +306,7 @@
         },
         {
             "name": "Ollama",
-            "icon": "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/ollama.png",
+            "icon": "./assets/Icons/ollama.png",
             "alt": "Ollama",
             "category": "IA"
         },
