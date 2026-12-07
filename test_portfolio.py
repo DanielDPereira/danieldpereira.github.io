@@ -127,6 +127,13 @@ class TestBuildHTMLGenerators(unittest.TestCase):
         for item in self.data["certificates"]:
             self.assertIn(html.escape(item["title"]), html_out)
 
+    def test_og_image_exists_and_is_referenced(self):
+        root = Path(__file__).parent
+        self.assertTrue((root / "assets" / "imagens" / "og-image.jpg").is_file())
+        index = (root / "index.html").read_text(encoding="utf-8")
+        self.assertIn('og:image" content="https://danieldpereira.github.io/assets/imagens/og-image.jpg"', index)
+        self.assertIn('og:image:width" content="1200"', index)
+
     def test_project_filters(self):
         html_out = render_project_filters(self.data["projects"])
         self.assertIn('data-filter-category="all"', html_out)

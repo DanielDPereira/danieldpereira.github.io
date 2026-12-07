@@ -29,6 +29,7 @@ if hasattr(sys.stdout, "reconfigure"):
 
 SITE_URL = "https://danieldpereira.github.io/"
 SITE_IMAGE_URL = f"{SITE_URL}assets/imagens/Foto.jpeg"
+OG_IMAGE_URL = f"{SITE_URL}assets/imagens/og-image.jpg"  # 1200x630, usada no compartilhamento
 
 
 def safe_text(val: Any) -> str:
@@ -541,7 +542,11 @@ def update_head_seo(html_content: str, profile: Dict[str, Any], featured_cert: O
   <meta property="og:url" content="{SITE_URL}">
   <meta property="og:title" content="{page_title}">
   <meta property="og:description" content="{desc}">
-  <meta property="og:image" content="{SITE_IMAGE_URL}">
+  <meta property="og:image" content="{OG_IMAGE_URL}">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cartão de apresentação de {name}">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="{name} | Portfólio">
 
@@ -549,7 +554,7 @@ def update_head_seo(html_content: str, profile: Dict[str, Any], featured_cert: O
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{page_title}">
   <meta name="twitter:description" content="{desc}">
-  <meta name="twitter:image" content="{SITE_IMAGE_URL}">
+  <meta name="twitter:image" content="{OG_IMAGE_URL}">
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
