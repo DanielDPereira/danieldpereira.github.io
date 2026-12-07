@@ -9,7 +9,7 @@ function buildProjectCard(project, index) {
   const techsAttr = techList.map((tech) => String(tech).toLowerCase()).join('|');
 
   return `
-    <article class="project-card" data-project-index="${index}" data-category="${safeText(slug(project.filterCategory))}" data-techs="${safeText(techsAttr)}">
+    <article class="project-card" data-project-index="${index}" data-category="${safeText((project.filterCategories || []).map(slug).join(' '))}" data-techs="${safeText(techsAttr)}">
       <img src="${safeText(project.thumbnail)}" alt="Thumbnail do projeto ${safeText(project.title)}" loading="lazy">
       <div class="project-body">
         <p class="project-meta">${safeText(project.category)} • ${safeText(project.year)}</p>
@@ -77,7 +77,7 @@ export function initProjectFilters() {
     let fatecVisible = 0;
 
     cards.forEach((card) => {
-      const matchCategory = category === 'all' || card.dataset.category === category;
+      const matchCategory = category === 'all' || (card.dataset.category || '').split(' ').includes(category);
       const matchTech = techValue === 'all' || (card.dataset.techs || '').split('|').includes(techValue);
       const show = matchCategory && matchTech;
       card.hidden = !show;

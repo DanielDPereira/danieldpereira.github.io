@@ -18,6 +18,7 @@ from build import (
     render_featured_certificate,
     render_experiences,
     render_projects,
+    FILTER_CATEGORY_LABELS,
     render_project_filters,
     render_skills,
     run_build,
@@ -132,7 +133,8 @@ class TestBuildHTMLGenerators(unittest.TestCase):
         self.assertIn('id="project-tech-filter"', html_out)
         cards = render_projects(self.data["projects"], "main") + render_projects(self.data["projects"], "fatec")
         for item in self.data["projects"]:
-            self.assertTrue(item.get("filterCategory"), item["title"])
+            self.assertTrue(item.get("filterCategories"), item["title"])
+            self.assertTrue(set(item["filterCategories"]) <= set(FILTER_CATEGORY_LABELS), item["title"])
         self.assertEqual(cards.count('<article class="project-card"'), len(self.data["projects"]))
         self.assertIn("API 4º Sem.", render_projects(self.data["projects"], "fatec"))
         self.assertNotIn("Aerocode", render_projects(self.data["projects"], "fatec"))

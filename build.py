@@ -216,6 +216,7 @@ FILTER_CATEGORY_LABELS = {
     "Dados": "Dados",
     "Automação": "Automação",
     "Web": "Web",
+    "Desktop": "Desktop",
     "Ferramentas": "Ferramentas",
     "Fatec": "Fatec",
 }
@@ -236,8 +237,7 @@ def render_project_filters(projects_list: List[Dict[str, Any]]) -> str:
     counts: Dict[str, int] = {}
     tech_counts: Dict[str, int] = {}
     for item in projects_list:
-        cat = item.get("filterCategory")
-        if cat:
+        for cat in item.get("filterCategories", []) or []:
             counts[cat] = counts.get(cat, 0) + 1
         for t in item.get("technologies", []) or []:
             tech_counts[t] = tech_counts.get(t, 0) + 1
@@ -296,7 +296,7 @@ def render_projects(projects_list: List[Dict[str, Any]], group: Optional[str] = 
             chips_html = f'\n          <div class="chip-list">\n            {chips}\n          </div>'
 
         all_techs = [str(t).lower() for t in techs] if isinstance(techs, list) else []
-        category_attr = _slug(item.get("filterCategory", ""))
+        category_attr = " ".join(_slug(c) for c in item.get("filterCategories", []) or [])
         techs_attr = safe_text("|".join(all_techs))
 
         card = (
