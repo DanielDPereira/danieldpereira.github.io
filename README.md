@@ -43,6 +43,18 @@ portfolio-data.json (Fonte Única de Verdade)
 - `validator.py`: Validador de esquema e presença de dados obrigatórios no JSON.
 - `build.py`: Script determinístico de pré-renderização estática de HTML, SEO e geração de `sitemap.xml` / `robots.txt`.
 - `portfolio-data.json`: Fonte única de verdade contendo todos os dados do portfólio.
+- `test_portfolio.py`: Testes automatizados (`python -m unittest test_portfolio`) para dados, filtros, agrupamento Fatec e metadados.
+
+### Modelo de projetos
+
+Cada projeto em `portfolio-data.json` possui:
+
+- `filterCategories`: lista com uma ou mais categorias de filtro (`IA`, `Dados`, `Automação`, `Web`, `Desktop`, `Ferramentas`, `API`). Um projeto pode estar em várias.
+- `group`: opcional; `"fatec"` é reservado aos 4 Projetos Integradores (API) e os renderiza em bloco próprio.
+- `thumbnail` e `images`: capa e galeria exibida no modal (com animação de slide).
+- `technologies`: alimenta o filtro por tecnologia (apenas tecnologias com 2+ projetos e presentes na lista curada de `script/ui/projects.js`).
+
+Os filtros (categoria com contagem e tecnologia) são renderizados no build e hidratados em `script/ui/projects.js`.
 
 ### Frontend JavaScript (`script/`)
 
@@ -96,6 +108,8 @@ Para atualizar o conteúdo do portfólio:
 
 ## 🎯 SEO & Acessibilidade
 
+- Skip-link "Pular para o conteúdo", `theme-color`, aviso `<noscript>` e botão fixo "voltar ao topo".
+- Imagem de compartilhamento 1200×630 (`assets/imagens/og-image.jpg`) com tags Open Graph de tamanho.
 - HTML5 100% semântico com hierarquia de títulos (`H1` único para a pessoa, `H2` para seções, `H3` para cards).
 - Metadados completos no `<head>`: Title, Description, Canonical Tag, Open Graph, Twitter Cards.
 - Dados Estruturados Schema.org (`@type: Person`) via JSON-LD.
