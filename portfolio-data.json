@@ -1034,7 +1034,10 @@
             "status": "Concluído",
             "thumbnail": "./assets/imagens/ThumbProjetos/api-1-semestre/API1Semestre.png",
             "images": [
-                "./assets/imagens/ThumbProjetos/api-1-semestre/API1Semestre.png"
+                "./assets/imagens/ThumbProjetos/api-1-semestre/API1Semestre.png",
+                "./assets/imagens/ThumbProjetos/api-1-semestre/formulario-atestado.jpg",
+                "./assets/imagens/ThumbProjetos/api-1-semestre/historico-atestados.jpg",
+                "./assets/imagens/ThumbProjetos/api-1-semestre/gerenciamento-scrum.jpg"
             ],
             "technologies": [
                 "Python",
