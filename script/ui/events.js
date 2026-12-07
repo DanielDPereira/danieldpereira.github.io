@@ -57,8 +57,40 @@ function bindMobileMenuEvents() {
   });
 }
 
+function bindBackToTop() {
+  const button = document.getElementById('back-to-top');
+  if (!button) return;
+
+  const SHOW_AFTER = 480;
+  let ticking = false;
+
+  const update = () => {
+    button.classList.toggle('visible', window.scrollY > SHOW_AFTER);
+    ticking = false;
+  };
+
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (!ticking) {
+        window.requestAnimationFrame(update);
+        ticking = true;
+      }
+    },
+    { passive: true }
+  );
+
+  button.addEventListener('click', () => {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  });
+
+  update();
+}
+
 export function attachGlobalEvents() {
   bindModalCloseEvents();
   bindKeyboardEvents();
   bindMobileMenuEvents();
+  bindBackToTop();
 }
