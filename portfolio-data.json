@@ -40,7 +40,7 @@
         ],
         "stats": [
             {
-                "value": "17+",
+                "value": "16+",
                 "label": "Tecnologias"
             },
             {
@@ -227,70 +227,10 @@
             "category": "Linguagem"
         },
         {
-            "name": "JavaScript",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
-            "alt": "JavaScript",
-            "category": "Frontend"
-        },
-        {
-            "name": "MySQL",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
-            "alt": "MySQL",
-            "category": "Banco de Dados"
-        },
-        {
-            "name": "HTML5",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
-            "alt": "HTML5",
-            "category": "Frontend"
-        },
-        {
-            "name": "CSS3",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
-            "alt": "CSS3",
-            "category": "Frontend"
-        },
-        {
-            "name": "Git",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
-            "alt": "Git",
-            "category": "Versionamento"
-        },
-        {
-            "name": "Github",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
-            "alt": "Github",
-            "category": "Versionamento"
-        },
-        {
-            "name": "Docker",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg",
-            "alt": "Docker",
-            "category": "Infraestrutura"
-        },
-        {
-            "name": "n8n",
-            "icon": "./assets/Icons/n8n-color.svg",
-            "alt": "n8n",
-            "category": "Automação"
-        },
-        {
-            "name": "Ollama",
-            "icon": "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/ollama.png",
-            "alt": "Ollama",
-            "category": "IA"
-        },
-        {
             "name": "Java",
             "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
             "alt": "Java",
             "category": "Linguagem"
-        },
-        {
-            "name": "Spring Boot",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg",
-            "alt": "Spring Boot",
-            "category": "Backend"
         },
         {
             "name": "TypeScript",
@@ -299,10 +239,40 @@
             "category": "Linguagem"
         },
         {
-            "name": "SQL",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg",
-            "alt": "SQL",
-            "category": "Banco de Dados"
+            "name": "JavaScript",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+            "alt": "JavaScript",
+            "category": "Linguagem"
+        },
+        {
+            "name": "React",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+            "alt": "React",
+            "category": "Front-end"
+        },
+        {
+            "name": "HTML5 / CSS3",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
+            "alt": "HTML5 e CSS3",
+            "category": "Front-end"
+        },
+        {
+            "name": "FastAPI",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg",
+            "alt": "FastAPI",
+            "category": "Back-end"
+        },
+        {
+            "name": "Spring Boot",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg",
+            "alt": "Spring Boot",
+            "category": "Back-end"
+        },
+        {
+            "name": "Node.js",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+            "alt": "Node.js",
+            "category": "Back-end"
         },
         {
             "name": "Pandas",
@@ -311,16 +281,40 @@
             "category": "Dados"
         },
         {
-            "name": "FastAPI",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg",
-            "alt": "FastAPI",
-            "category": "Backend"
+            "name": "SQL / MySQL",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+            "alt": "SQL e MySQL",
+            "category": "Banco de Dados"
         },
         {
             "name": "LangChain",
             "icon": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/langchain.svg",
             "alt": "LangChain",
             "category": "IA"
+        },
+        {
+            "name": "Ollama",
+            "icon": "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/ollama.png",
+            "alt": "Ollama",
+            "category": "IA"
+        },
+        {
+            "name": "n8n",
+            "icon": "./assets/Icons/n8n-color.svg",
+            "alt": "n8n",
+            "category": "Automação"
+        },
+        {
+            "name": "Docker",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg",
+            "alt": "Docker",
+            "category": "Infraestrutura"
+        },
+        {
+            "name": "Git & GitHub",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+            "alt": "Git e GitHub",
+            "category": "Versionamento"
         }
     ],
     "projects": [
