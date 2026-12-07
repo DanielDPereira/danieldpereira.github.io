@@ -117,7 +117,7 @@ class TestBuildHTMLGenerators(unittest.TestCase):
         # Projetos: 2026 no topo (Brasil na Copa AI) e 2023 na base (API 1º Semestre)
         self.assertEqual(self.data["projects"][0]["year"], "2026")
         self.assertEqual(self.data["projects"][-1]["year"], "2023")
-        self.assertEqual(self.data["projects"][0]["title"], "Brasil na Copa AI (RAG Chatbot)")
+        self.assertEqual(self.data["projects"][0]["title"], "BacklogForge (Backlog com IA)")
         self.assertEqual(self.data["projects"][-1]["title"], "Sistema de gestão de atestados e avaliação Scrum")
 
         # Certificados: 2022 no final

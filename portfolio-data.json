@@ -40,11 +40,11 @@
         ],
         "stats": [
             {
-                "value": "12+",
+                "value": "17+",
                 "label": "Tecnologias"
             },
             {
-                "value": "18+",
+                "value": "22+",
                 "label": "Projetos"
             },
             {
@@ -226,12 +226,6 @@
             "category": "Linguagem"
         },
         {
-            "name": "Flask",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg",
-            "alt": "Flask",
-            "category": "Backend"
-        },
-        {
             "name": "JavaScript",
             "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
             "alt": "JavaScript",
@@ -286,19 +280,181 @@
             "category": "IA"
         },
         {
-            "name": "OpenAI",
-            "icon": "https://cdn.oaistatic.com/assets/favicon-miwirzcw.ico",
-            "alt": "OpenAI",
-            "category": "IA"
+            "name": "Java",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
+            "alt": "Java",
+            "category": "Linguagem"
         },
         {
-            "name": "Arduino",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg",
-            "alt": "Arduino",
-            "category": "Hardware"
+            "name": "Spring Boot",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg",
+            "alt": "Spring Boot",
+            "category": "Backend"
+        },
+        {
+            "name": "TypeScript",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+            "alt": "TypeScript",
+            "category": "Linguagem"
+        },
+        {
+            "name": "SQL",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg",
+            "alt": "SQL",
+            "category": "Banco de Dados"
+        },
+        {
+            "name": "Pandas",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg",
+            "alt": "Pandas",
+            "category": "Dados"
+        },
+        {
+            "name": "FastAPI",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg",
+            "alt": "FastAPI",
+            "category": "Backend"
+        },
+        {
+            "name": "LangChain",
+            "icon": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/langchain.svg",
+            "alt": "LangChain",
+            "category": "IA"
         }
     ],
     "projects": [
+        {
+            "title": "BacklogForge (Backlog com IA)",
+            "description": "Plataforma web que gera Product Backlogs estruturados (épicos, histórias, tarefas e sprints) a partir de documentação em PDF usando Spring AI e Gemini.",
+            "longDescription": "Aplicação em Java 21 com Spring Boot e Spring AI que transforma documentação de projetos (PDFs vetoriais ou escaneados) em backlog pronto para execução, com épicos, histórias de usuário, critérios de aceitação, estimativas em Fibonacci e distribuição em sprints. Combina extração de texto com Apache PDFBox, OCR multimodal com IA, edição inline e exportação em PDF, Markdown e CSV.",
+            "category": "IA e Automação",
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/backlogforge/formulario.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/backlogforge/formulario.jpg",
+                "./assets/imagens/ThumbProjetos/backlogforge/backlog-gerado.jpg"
+            ],
+            "technologies": [
+                "Java",
+                "Spring Boot",
+                "Spring AI",
+                "Gemini"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/BacklogForge"
+                }
+            ]
+        },
+        {
+            "title": "Local LLM Bench",
+            "description": "Dashboard local para comparar modelos Ollama por TTFT, tokens/s, tempo total e consumo de CPU, RAM e GPU.",
+            "longDescription": "Aplicação com backend em FastAPI e frontend em HTML, CSS e JavaScript com Chart.js que executa o mesmo prompt em diferentes modelos locais e compara velocidade e consumo aproximado de hardware, medindo TTFT, throughput de geração, tempo de carregamento, CPU, RAM e GPU/VRAM (NVIDIA, quando disponível).",
+            "category": "IA e NLP",
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/local-llm-bench/comparativo.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/local-llm-bench/configuracao.jpg",
+                "./assets/imagens/ThumbProjetos/local-llm-bench/comparativo.jpg",
+                "./assets/imagens/ThumbProjetos/local-llm-bench/graficos.jpg"
+            ],
+            "technologies": [
+                "Python",
+                "FastAPI",
+                "Ollama",
+                "Chart.js"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/local-llm-bench"
+                }
+            ]
+        },
+        {
+            "title": "RepoAnalyzer",
+            "description": "Ferramenta local que analisa repositórios GitHub com análise estática e um LLM executado no Ollama, gerando um relatório técnico em Markdown.",
+            "longDescription": "Importa repositórios públicos com clone raso, faz inventário de arquivos e detecção de linguagens, extrai funções, classes e imports com o módulo ast do Python e usa um LLM local (Ollama) para analisar o código por blocos. Consolida os resultados em uma síntese do projeto e em um relatório Markdown, com progresso em tempo real e ETA, tudo sem API externa de IA.",
+            "category": "IA e NLP",
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/repoanalyzer/analise-em-andamento.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/repoanalyzer/analise-em-andamento.jpg"
+            ],
+            "technologies": [
+                "Python",
+                "FastAPI",
+                "Ollama",
+                "AST"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/RepoAnalyzer"
+                }
+            ]
+        },
+        {
+            "title": "n8n-local-sync (PyPI Package)",
+            "description": "CLI em Python, publicada no PyPI, para versionar, validar e sincronizar workflows do n8n com Git.",
+            "longDescription": "Ferramenta de linha de comando que trata workflows do n8n como código: sincroniza em ambos os sentidos pela API REST oficial, detecta estados LOCAL_MODIFIED, REMOTE_MODIFIED e CONFLICT, valida a estrutura e procura segredos hardcoded, normaliza metadados para diffs limpos no Git e oferece modo dry-run, filtro por tags e uso em pipelines de CI/CD.",
+            "category": "Ferramenta & Biblioteca",
+            "year": "2026",
+            "status": "Publicado no PyPI",
+            "thumbnail": "./assets/imagens/ThumbProjetos/n8n-local-sync/comandos.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/n8n-local-sync/comandos.jpg",
+                "./assets/imagens/ThumbProjetos/n8n-local-sync/init-validate.jpg"
+            ],
+            "technologies": [
+                "Python",
+                "n8n",
+                "Git",
+                "CI/CD",
+                "CLI"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/n8n-local-sync"
+                },
+                {
+                    "label": "PyPI Package",
+                    "url": "https://pypi.org/project/n8n-local-sync/"
+                }
+            ]
+        },
+        {
+            "title": "DecapeParam",
+            "description": "Aplicação web offline que gera o arquivo de parâmetros de decape para o CLP da máquina SA01, com receitas, histórico de troca de faca e cadastro de Part Numbers.",
+            "longDescription": "Substitui uma planilha Excel com macro e o transporte por pen drive: o operador ajusta receitas, registra trocas de faca, confere o que mudou desde o último arquivo e gera o TXT no formato esperado pelo CLP, direto no computador da máquina. Feita com JavaScript puro, IndexedDB e testes em Node.js, sem frameworks, sem internet e com backup e restauração dos dados.",
+            "category": "Automação Industrial",
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/decapeparam/receitas.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/decapeparam/receitas.jpg",
+                "./assets/imagens/ThumbProjetos/decapeparam/gerar-txt.jpg",
+                "./assets/imagens/ThumbProjetos/decapeparam/part-numbers.jpg"
+            ],
+            "technologies": [
+                "JavaScript",
+                "IndexedDB",
+                "HTML5",
+                "CSS3",
+                "CLP"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/DecapeParam"
+                }
+            ]
+        },
         {
             "title": "Brasil na Copa AI (RAG Chatbot)",
             "description": "Chatbot com IA e RAG (Retrieval-Augmented Generation) para responder sobre o histórico e estatísticas da seleção brasileira em Copas do Mundo.",
@@ -370,8 +526,12 @@
             "category": "Projeto Acadêmico",
             "year": "2026",
             "status": "Concluído",
-            "thumbnail": ".",
-            "images": [],
+            "thumbnail": "./assets/imagens/ThumbProjetos/aerocode/frota.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/aerocode/login-cadastro.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/frota.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/relatorio.jpg"
+            ],
             "technologies": [
                 "TypeScript",
                 "POO",
@@ -392,8 +552,11 @@
             "category": "Engenharia de Dados",
             "year": "2026",
             "status": "Concluído",
-            "thumbnail": ".",
-            "images": [],
+            "thumbnail": "./assets/imagens/ThumbProjetos/pdf-ocr-reader/resposta.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/pdf-ocr-reader/swagger.jpg",
+                "./assets/imagens/ThumbProjetos/pdf-ocr-reader/resposta.jpg"
+            ],
             "technologies": [
                 "Python",
                 "Tesseract OCR",
@@ -414,8 +577,10 @@
             "category": "Projeto Acadêmico",
             "year": "2026",
             "status": "Concluído",
-            "thumbnail": ".",
-            "images": [],
+            "thumbnail": "./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg"
+            ],
             "technologies": [
                 "Java",
                 "JavaFX",
@@ -437,8 +602,12 @@
             "category": "Finanças e Dados",
             "year": "2026",
             "status": "Concluído",
-            "thumbnail": ".",
-            "images": [],
+            "thumbnail": "./assets/imagens/ThumbProjetos/fii-monitor/posicao.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/fii-monitor/posicao.jpg",
+                "./assets/imagens/ThumbProjetos/fii-monitor/historico.jpg",
+                "./assets/imagens/ThumbProjetos/fii-monitor/ativos.jpg"
+            ],
             "technologies": [
                 "Python",
                 "yfinance",
@@ -545,7 +714,7 @@
         {
             "title": "JSON → TOON Converter (n8n)",
             "description": "Workflow no n8n que converte estruturas JSON para o formato TOON, reduzindo o consumo de tokens e melhorando a qualidade de contexto em pipelines com agentes de IA.",
-            "longDescription": "Automação desenvolvida no n8n para transformar dados JSON verbosos no formato TOON (Text-Oriented Object Notation), uma representação mais compacta e eficiente para consumo por modelos de linguagem. O workflow é especialmente útil em pipelines de IA onde o contexto precisa ser denso em informação e econômico em tokens, contribuindo diretamente para a qualidade das respostas dos agentes e redução de custos de inferência.",
+            "longDescription": "Automação desenvolvida no n8n para transformar dados JSON verbosos no formato TOON (Token-Oriented Object Notation), uma representação mais compacta e eficiente para consumo por modelos de linguagem. O workflow é especialmente útil em pipelines de IA onde o contexto precisa ser denso em informação e econômico em tokens, contribuindo diretamente para a qualidade das respostas dos agentes e redução de custos de inferência.",
             "category": "Automação e IA",
             "year": "2025",
             "status": "Concluído",
@@ -675,11 +844,11 @@
             "links": [
                 {
                     "label": "Repositório",
-                    "url": "https://github.com/DanielDPereira/danieldias.py"
+                    "url": "https://github.com/DanielDPereira/danieldpereira.github.io"
                 },
                 {
                     "label": "Demonstração",
-                    "url": "https://danieldpereira.github.io/danieldias.py/"
+                    "url": "https://danieldpereira.github.io/"
                 }
             ]
         },
