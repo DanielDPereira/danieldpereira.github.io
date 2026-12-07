@@ -635,6 +635,49 @@
             "filterCategory": "Dados"
         },
         {
+            "title": "Aerocode — Gestão Industrial de Aeronaves (AV3 Fullstack)",
+            "description": "Sistema fullstack de gestão da produção aeronáutica (aeronaves, peças, etapas, testes e relatórios), com API REST autenticada, controle de acesso por perfil e interface React. Evoluiu em 3 versões: AV1 (CLI), AV2 (front-end) e AV3 (fullstack completo).",
+            "longDescription": "Projeto acadêmico de POO e desenvolvimento web da Fatec SJC que evoluiu em três entregas: AV1 — aplicação apenas em linha de comando (TypeScript/Node.js); AV2 — apenas front-end (React, com dados simulados); AV3 — versão completa e destaque do projeto: front-end React + TypeScript + Vite + Tailwind, API REST em Express com Prisma ORM e MySQL, autenticação JWT, controle de acesso por perfil (administrador, engenheiro e operador), documentação Swagger, ambiente Docker e suíte de testes. Gerencia aeronaves, inventário de peças, etapas de produção com alocação de funcionários, inspeções/testes e geração de relatórios.",
+            "category": "Projeto Acadêmico",
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/aerocode/av3-dashboard.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/aerocode/av3-dashboard.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/av3-pecas.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/av3-etapas.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/av3-testes.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/frota.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/relatorio.jpg"
+            ],
+            "technologies": [
+                "React",
+                "TypeScript",
+                "Node.js",
+                "Express",
+                "Prisma",
+                "MySQL",
+                "JWT",
+                "Docker",
+                "Tailwind CSS"
+            ],
+            "links": [
+                {
+                    "label": "AV3 — Fullstack (destaque)",
+                    "url": "https://github.com/DanielDPereira/AV3"
+                },
+                {
+                    "label": "AV2 — Front-end",
+                    "url": "https://github.com/DanielDPereira/AV2"
+                },
+                {
+                    "label": "AV1 — CLI",
+                    "url": "https://github.com/DanielDPereira/AV1"
+                }
+            ],
+            "filterCategory": "Fatec"
+        },
+        {
             "title": "PalavrometrIA",
             "description": "Analisador web de textos com PLN que extrai estatísticas linguísticas, palavras-chave, entidades nomeadas, legibilidade e gráficos — a partir de texto colado, URL ou arquivo.",
             "longDescription": "Aplicação fullstack em Python/Flask que aplica uma pipeline completa de Processamento de Linguagem Natural com SpaCy. Aceita múltiplas fontes de entrada (texto, URL via BeautifulSoup e arquivos .txt/.pdf/.docx via PyMuPDF) e retorna um dashboard com contagem de palavras, distribuição gramatical (POS), frequência de termos, reconhecimento de entidades (NER), índice de legibilidade Gulpease e tempo estimado de leitura. Os resultados são visualizados com Chart.js e podem ser exportados como PDF via FPDF. Suporta textos em português e inglês com detecção automática de idioma.",
@@ -727,6 +770,32 @@
                 }
             ],
             "filterCategory": "Dados"
+        },
+        {
+            "title": "Gerenciador de Usuários JavaFX & MySQL",
+            "description": "Sistema desktop em Java com JavaFX e MySQL para administração de usuários, aplicando POO, padrão DAO e criptografia BCrypt.",
+            "longDescription": "Aplicação desktop robusta desenvolvida em Java como estudo de Programação Orientada a Objetos (POO). Implementa padrão CRUD completo, arquitetura em camadas (DAO), interface gráfica moderna em JavaFX e armazenamento seguro de credenciais com BCrypt e banco MySQL.",
+            "category": "Projeto Acadêmico",
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg"
+            ],
+            "technologies": [
+                "Java",
+                "JavaFX",
+                "MySQL",
+                "POO",
+                "BCrypt"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/CRUD-users-JavaFX"
+                }
+            ],
+            "filterCategory": "Fatec"
         },
         {
             "title": "QR Code Generator",
@@ -979,77 +1048,6 @@
                 {
                     "label": "Repositório",
                     "url": "https://github.com/DanielDPereira/API-1"
-                }
-            ],
-            "filterCategory": "Fatec",
-            "group": "fatec"
-        },
-        {
-            "title": "Aerocode — Gestão Industrial de Aeronaves (AV3 Fullstack)",
-            "description": "Sistema fullstack de gestão da produção aeronáutica (aeronaves, peças, etapas, testes e relatórios), com API REST autenticada, controle de acesso por perfil e interface React. Evoluiu em 3 versões: AV1 (CLI), AV2 (front-end) e AV3 (fullstack completo).",
-            "longDescription": "Projeto acadêmico de POO e desenvolvimento web da Fatec SJC que evoluiu em três entregas: AV1 — aplicação apenas em linha de comando (TypeScript/Node.js); AV2 — apenas front-end (React, com dados simulados); AV3 — versão completa e destaque do projeto: front-end React + TypeScript + Vite + Tailwind, API REST em Express com Prisma ORM e MySQL, autenticação JWT, controle de acesso por perfil (administrador, engenheiro e operador), documentação Swagger, ambiente Docker e suíte de testes. Gerencia aeronaves, inventário de peças, etapas de produção com alocação de funcionários, inspeções/testes e geração de relatórios.",
-            "category": "Projeto Acadêmico",
-            "year": "2026",
-            "status": "Concluído",
-            "thumbnail": "./assets/imagens/ThumbProjetos/aerocode/av3-dashboard.jpg",
-            "images": [
-                "./assets/imagens/ThumbProjetos/aerocode/av3-dashboard.jpg",
-                "./assets/imagens/ThumbProjetos/aerocode/av3-pecas.jpg",
-                "./assets/imagens/ThumbProjetos/aerocode/av3-etapas.jpg",
-                "./assets/imagens/ThumbProjetos/aerocode/av3-testes.jpg",
-                "./assets/imagens/ThumbProjetos/aerocode/frota.jpg",
-                "./assets/imagens/ThumbProjetos/aerocode/relatorio.jpg"
-            ],
-            "technologies": [
-                "React",
-                "TypeScript",
-                "Node.js",
-                "Express",
-                "Prisma",
-                "MySQL",
-                "JWT",
-                "Docker",
-                "Tailwind CSS"
-            ],
-            "links": [
-                {
-                    "label": "AV3 — Fullstack (destaque)",
-                    "url": "https://github.com/DanielDPereira/AV3"
-                },
-                {
-                    "label": "AV2 — Front-end",
-                    "url": "https://github.com/DanielDPereira/AV2"
-                },
-                {
-                    "label": "AV1 — CLI",
-                    "url": "https://github.com/DanielDPereira/AV1"
-                }
-            ],
-            "filterCategory": "Fatec",
-            "group": "fatec"
-        },
-        {
-            "title": "Gerenciador de Usuários JavaFX & MySQL",
-            "description": "Sistema desktop em Java com JavaFX e MySQL para administração de usuários, aplicando POO, padrão DAO e criptografia BCrypt.",
-            "longDescription": "Aplicação desktop robusta desenvolvida em Java como estudo de Programação Orientada a Objetos (POO). Implementa padrão CRUD completo, arquitetura em camadas (DAO), interface gráfica moderna em JavaFX e armazenamento seguro de credenciais com BCrypt e banco MySQL.",
-            "category": "Projeto Acadêmico",
-            "year": "2026",
-            "status": "Concluído",
-            "thumbnail": "./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg",
-            "images": [
-                "./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg"
-            ],
-            "technologies": [
-                "Java",
-                "JavaFX",
-                "MySQL",
-                "POO",
-                "BCrypt"
-            ],
-            "links": [
-                {
-                    "label": "Repositório",
-                    "url": "https://github.com/DanielDPereira/CRUD-users-JavaFX"
                 }
             ],
             "filterCategory": "Fatec",

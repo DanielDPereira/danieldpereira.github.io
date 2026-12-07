@@ -217,7 +217,7 @@ FILTER_CATEGORY_LABELS = {
     "Automação": "Automação",
     "Web": "Web",
     "Ferramentas": "Ferramentas",
-    "Fatec": "Fatec (API)",
+    "Fatec": "Fatec",
 }
 # Tecnologias oferecidas no filtro (ordem de exibição); só aparecem se houver projetos suficientes
 TECH_FILTER_WHITELIST = ["Python", "Java", "JavaScript", "TypeScript", "React", "Node.js", "FastAPI", "n8n", "Ollama", "MySQL"]
@@ -229,7 +229,7 @@ def _slug(value: str) -> str:
 
 
 def render_project_filters(projects_list: List[Dict[str, Any]]) -> str:
-    """Barra de filtros (categorias, tecnologia e busca) derivada dos dados dos projetos."""
+    """Barra de filtros (categorias e tecnologia) derivada dos dados dos projetos."""
     if not isinstance(projects_list, list) or not projects_list:
         return ""
 
@@ -266,9 +266,6 @@ def render_project_filters(projects_list: List[Dict[str, Any]]) -> str:
         '          <select id="project-tech-filter" class="filter-select">\n            '
         + options_html
         + '\n          </select>\n'
-        '          <label class="sr-only" for="project-search">Buscar projetos</label>\n'
-        '          <input id="project-search" class="filter-search" type="search" '
-        'placeholder="Buscar projeto ou tecnologia..." autocomplete="off">\n'
         '        </div>\n'
         '        <p id="project-filter-empty" class="muted" hidden>Nenhum projeto encontrado com esses filtros.</p>'
     )
@@ -300,12 +297,11 @@ def render_projects(projects_list: List[Dict[str, Any]], group: Optional[str] = 
 
         all_techs = [str(t).lower() for t in techs] if isinstance(techs, list) else []
         category_attr = _slug(item.get("filterCategory", ""))
-        search_attr = safe_text(" ".join([title, desc] + all_techs).lower())
         techs_attr = safe_text("|".join(all_techs))
 
         card = (
             f'<article class="project-card" data-project-index="{idx}" data-category="{category_attr}" '
-            f'data-techs="{techs_attr}" data-search="{search_attr}">\n'
+            f'data-techs="{techs_attr}">\n'
             f'          <img src="{thumb}" alt="Thumbnail do projeto {title}" loading="lazy">\n'
             f'          <div class="project-body">\n'
             f'            <p class="project-meta">{cat} • {year}</p>\n'

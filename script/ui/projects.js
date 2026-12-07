@@ -7,10 +7,9 @@ function buildProjectCard(project, index) {
   const techList = Array.isArray(project.technologies) ? project.technologies : [];
   const technologies = techList.slice(0, 3).map((tech) => `<span class="chip">${safeText(tech)}</span>`).join('');
   const techsAttr = techList.map((tech) => String(tech).toLowerCase()).join('|');
-  const searchAttr = [project.title, project.description, ...techList].join(' ').toLowerCase();
 
   return `
-    <article class="project-card" data-project-index="${index}" data-category="${safeText(slug(project.filterCategory))}" data-techs="${safeText(techsAttr)}" data-search="${safeText(searchAttr)}">
+    <article class="project-card" data-project-index="${index}" data-category="${safeText(slug(project.filterCategory))}" data-techs="${safeText(techsAttr)}">
       <img src="${safeText(project.thumbnail)}" alt="Thumbnail do projeto ${safeText(project.title)}" loading="lazy">
       <div class="project-body">
         <p class="project-meta">${safeText(project.category)} • ${safeText(project.year)}</p>
@@ -59,7 +58,7 @@ export function renderProjects(projects) {
   hydrateGrid(document.getElementById('fatec-grid'), projects, 'fatec');
 }
 
-/** Filtros por categoria, tecnologia e busca; operam sobre os cards já presentes no DOM. */
+/** Filtros por categoria e tecnologia; operam sobre os cards já presentes no DOM. */
 export function initProjectFilters() {
   const bar = document.getElementById('project-filters');
   if (!bar || bar.dataset.hydrated) return;
@@ -67,14 +66,12 @@ export function initProjectFilters() {
 
   const chips = Array.from(bar.querySelectorAll('[data-filter-category]'));
   const tech = document.getElementById('project-tech-filter');
-  const search = document.getElementById('project-search');
   const empty = document.getElementById('project-filter-empty');
   const fatecBlock = document.getElementById('fatec-block');
   let category = 'all';
 
   function apply() {
     const cards = Array.from(document.querySelectorAll('#projects-grid .project-card, #fatec-grid .project-card'));
-    const term = (search?.value || '').trim().toLowerCase();
     const techValue = tech?.value || 'all';
     let visible = 0;
     let fatecVisible = 0;
@@ -82,8 +79,7 @@ export function initProjectFilters() {
     cards.forEach((card) => {
       const matchCategory = category === 'all' || card.dataset.category === category;
       const matchTech = techValue === 'all' || (card.dataset.techs || '').split('|').includes(techValue);
-      const matchSearch = !term || (card.dataset.search || '').includes(term);
-      const show = matchCategory && matchTech && matchSearch;
+      const show = matchCategory && matchTech;
       card.hidden = !show;
       if (show) {
         visible += 1;
@@ -107,5 +103,4 @@ export function initProjectFilters() {
     });
   });
   tech?.addEventListener('change', apply);
-  search?.addEventListener('input', apply);
 }

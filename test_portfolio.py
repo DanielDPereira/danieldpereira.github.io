@@ -130,13 +130,13 @@ class TestBuildHTMLGenerators(unittest.TestCase):
         html_out = render_project_filters(self.data["projects"])
         self.assertIn('data-filter-category="all"', html_out)
         self.assertIn('id="project-tech-filter"', html_out)
-        self.assertIn('id="project-search"', html_out)
         cards = render_projects(self.data["projects"], "main") + render_projects(self.data["projects"], "fatec")
         for item in self.data["projects"]:
             self.assertTrue(item.get("filterCategory"), item["title"])
         self.assertEqual(cards.count('<article class="project-card"'), len(self.data["projects"]))
-        self.assertIn('data-category="fatec"', render_projects(self.data["projects"], "fatec"))
-        self.assertNotIn('data-category="fatec"', render_projects(self.data["projects"], "main"))
+        self.assertIn("API 4º Sem.", render_projects(self.data["projects"], "fatec"))
+        self.assertNotIn("Aerocode", render_projects(self.data["projects"], "fatec"))
+        self.assertIn("Aerocode", render_projects(self.data["projects"], "main"))
 
     def test_chronological_descending_order(self):
         """Verifica se experiências, formação, projetos e certificados seguem ordem decrescente (mais recente primeiro)."""
