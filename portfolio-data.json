@@ -950,11 +950,15 @@
             "category": "Projeto Acadêmico",
             "year": "2026",
             "status": "Concluído",
-            "thumbnail": "./assets/imagens/ThumbProjetos/api-4-semestre/backlog-tree.jpg",
+            "thumbnail": "./assets/imagens/ThumbProjetos/api-4-semestre/backlog.jpg",
             "images": [
-                "./assets/imagens/ThumbProjetos/api-4-semestre/projects.jpg",
-                "./assets/imagens/ThumbProjetos/api-4-semestre/backlog-tree.jpg",
-                "./assets/imagens/ThumbProjetos/api-4-semestre/backlog-pbi-quality.jpg"
+                "./assets/imagens/ThumbProjetos/api-4-semestre/projetos.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/backlog.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/qualidade-pbi.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/decisoes.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/documentos.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/analise-repositorio.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/chat.jpg"
             ],
             "technologies": [
                 "React",
