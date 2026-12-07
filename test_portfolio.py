@@ -135,9 +135,9 @@ class TestBuildHTMLGenerators(unittest.TestCase):
         self.assertIn("Fatec", self.data["education"][0].get("institution", ""))
         self.assertIn("OBMEP", self.data["education"][-1].get("institution", ""))
 
-        # Projetos: 2026 no topo (Brasil na Copa AI) e 2023 na base (API 1º Semestre)
+        # Projetos: 2026 no topo (Brasil na Copa AI) e 2025 na base (API 1º Semestre)
         self.assertEqual(self.data["projects"][0]["year"], "2026")
-        self.assertEqual(self.data["projects"][-1]["year"], "2023")
+        self.assertEqual(self.data["projects"][-1]["year"], "2025")
         self.assertEqual(self.data["projects"][0]["title"], "BacklogForge (Backlog com IA)")
         self.assertEqual(self.data["projects"][-1]["title"], "Sistema de gestão de atestados e avaliação Scrum")
 

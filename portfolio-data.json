@@ -44,7 +44,7 @@
                 "label": "Tecnologias"
             },
             {
-                "value": "22+",
+                "value": "25+",
                 "label": "Projetos"
             },
             {
@@ -457,6 +457,64 @@
             ]
         },
         {
+            "title": "Sinapse — Base de Requisitos e Conhecimento (API 4º Sem.)",
+            "description": "Plataforma para organizar requisitos de software em backlog hierárquico (épico, feature, PBI), com base de conhecimento e IA local. Projeto Integrador com a PRO4TECH.",
+            "longDescription": "Projeto Integrador (API) do 4º semestre de ADS na Fatec SJC, desenvolvido pelo Grupo Galáticos para a PRO4TECH. O Sinapse centraliza requisitos e conhecimento de fábricas de software: backlog hierárquico, documentos indexados, busca semântica e conversa com IA local (Ollama) com governança e privacidade. Stack com React 19, Node.js, Python e PostgreSQL com pgvector. Atuação como Product Owner.",
+            "category": "Projeto Acadêmico",
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/api-4-semestre/backlog-tree.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/api-4-semestre/projects.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/backlog-tree.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/backlog-pbi-quality.jpg"
+            ],
+            "technologies": [
+                "React",
+                "Node.js",
+                "Python",
+                "PostgreSQL",
+                "pgvector",
+                "Ollama",
+                "Scrum"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/API-4"
+                }
+            ]
+        },
+        {
+            "title": "Mapa de Oportunidade para Crédito Inclusivo (API 3º Sem.)",
+            "description": "Plataforma de análise de crédito com dados públicos do Banco Central: mapa do Brasil por score de oportunidade, simulação Monte Carlo e assistente de IA. Projeto Integrador com a DM.",
+            "longDescription": "Projeto Integrador (API) do 3º semestre de ADS na Fatec SJC, em parceria com a DM (cartões de crédito). O desafio era identificar, usando exclusivamente dados públicos do Banco Central, regiões com oportunidade para ampliar o acesso ao crédito. A solução entrega dashboard com mapa do Brasil e ranking por Score IOI, indicadores de inadimplência e saldo de crédito, simulação Monte Carlo de cenários de ROI e um assistente de IA (Groq) para consultas em linguagem natural. Frontend React, backend NestJS e serviço de dados/IA em FastAPI. Atuação como Product Owner.",
+            "category": "Projeto Acadêmico",
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/api-3-semestre/dashboard.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/api-3-semestre/dashboard.jpg",
+                "./assets/imagens/ThumbProjetos/api-3-semestre/monte-carlo.jpg",
+                "./assets/imagens/ThumbProjetos/api-3-semestre/simulacao.jpg",
+                "./assets/imagens/ThumbProjetos/api-3-semestre/assistente-ia.jpg"
+            ],
+            "technologies": [
+                "React",
+                "NestJS",
+                "FastAPI",
+                "Python",
+                "Groq",
+                "Scrum"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/API-3"
+                }
+            ]
+        },
+        {
             "title": "Brasil na Copa AI (RAG Chatbot)",
             "description": "Chatbot com IA e RAG (Retrieval-Augmented Generation) para responder sobre o histórico e estatísticas da seleção brasileira em Copas do Mundo.",
             "longDescription": "Aplicação desenvolvida em Python que utiliza a arquitetura RAG (Retrieval-Augmented Generation) com LangChain e a API do Google Gemini para realizar consultas semânticas e estatísticas sobre a trajetória da Seleção Brasileira de Futebol em Copas do Mundo.",
@@ -521,27 +579,43 @@
             ]
         },
         {
-            "title": "Aerocode — Gestão de Aeronaves",
-            "description": "Sistema em linha de comando (CLI) em TypeScript para controle de produção de aeronaves, com princípios avançados de POO.",
-            "longDescription": "Aplicação desenvolvida em TypeScript para gerenciamento de processos e peças na produção aeronáutica (Aerocode). Projeto acadêmico de POO da Fatec SJC aplicando conceitos de encapsulamento, herança, polimorfismo e design patterns.",
+            "title": "Aerocode — Gestão Industrial de Aeronaves (AV3 Fullstack)",
+            "description": "Sistema fullstack de gestão da produção aeronáutica (aeronaves, peças, etapas, testes e relatórios), com API REST autenticada, controle de acesso por perfil e interface React. Evoluiu em 3 versões: AV1 (CLI), AV2 (front-end) e AV3 (fullstack completo).",
+            "longDescription": "Projeto acadêmico de POO e desenvolvimento web da Fatec SJC que evoluiu em três entregas: AV1 — aplicação apenas em linha de comando (TypeScript/Node.js); AV2 — apenas front-end (React, com dados simulados); AV3 — versão completa e destaque do projeto: front-end React + TypeScript + Vite + Tailwind, API REST em Express com Prisma ORM e MySQL, autenticação JWT, controle de acesso por perfil (administrador, engenheiro e operador), documentação Swagger, ambiente Docker e suíte de testes. Gerencia aeronaves, inventário de peças, etapas de produção com alocação de funcionários, inspeções/testes e geração de relatórios.",
             "category": "Projeto Acadêmico",
             "year": "2026",
             "status": "Concluído",
-            "thumbnail": "./assets/imagens/ThumbProjetos/aerocode/frota.jpg",
+            "thumbnail": "./assets/imagens/ThumbProjetos/aerocode/av3-dashboard.jpg",
             "images": [
-                "./assets/imagens/ThumbProjetos/aerocode/login-cadastro.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/av3-dashboard.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/av3-pecas.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/av3-etapas.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/av3-testes.jpg",
                 "./assets/imagens/ThumbProjetos/aerocode/frota.jpg",
                 "./assets/imagens/ThumbProjetos/aerocode/relatorio.jpg"
             ],
             "technologies": [
+                "React",
                 "TypeScript",
-                "POO",
                 "Node.js",
-                "CLI"
+                "Express",
+                "Prisma",
+                "MySQL",
+                "JWT",
+                "Docker",
+                "Tailwind CSS"
             ],
             "links": [
                 {
-                    "label": "Repositório",
+                    "label": "AV3 — Fullstack (destaque)",
+                    "url": "https://github.com/DanielDPereira/AV3"
+                },
+                {
+                    "label": "AV2 — Front-end",
+                    "url": "https://github.com/DanielDPereira/AV2"
+                },
+                {
+                    "label": "AV1 — CLI",
                     "url": "https://github.com/DanielDPereira/AV1"
                 }
             ]
@@ -909,11 +983,33 @@
             ]
         },
         {
+            "title": "PDI — Plano de Desenvolvimento Individual (API 2º Sem.)",
+            "description": "Aplicação Java Desktop com banco de dados para centralizar a gestão de PDIs do RH, substituindo planilhas avulsas. Projeto Integrador com a empresa Youtan.",
+            "longDescription": "Projeto Integrador (API) do 2º semestre de ADS na Fatec SJC, em parceria com a Youtan. O RH gerenciava os Planos de Desenvolvimento Individual em planilhas avulsas, sem histórico consolidado nem métricas. A solução é uma aplicação Java Desktop (JavaFX) com MySQL que cadastra usuários e PDIs, acompanha metas e gera relatórios, entregue em sprints com backlog priorizado, DoR/DoD e metodologia Scrum. Atuação como Team Developer.",
+            "category": "Projeto Acadêmico",
+            "year": "2025",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg",
+            "images": [],
+            "technologies": [
+                "Java",
+                "JavaFX",
+                "MySQL",
+                "Scrum"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/API-2"
+                }
+            ]
+        },
+        {
             "title": "Sistema de gestão de atestados e avaliação Scrum",
             "description": "Plataforma web completa para gerenciamento de atestados médicos e avaliação de equipes Scrum, desenvolvida como Projeto Integrador (API) no 1º semestre de ADS na Fatec.",
             "longDescription": "Aplicação fullstack desenvolvida em equipe com metodologia Scrum, composta por frontend em HTML, CSS e JavaScript e backend em Python/Flask. O sistema permite que alunos enviem e acompanhem atestados médicos e que funcionários os aprovem ou rejeitem. Conta ainda com um módulo de avaliação 360° para equipes ágeis, cadastro de times, geração de relatórios de desempenho e controle de acesso por perfis. O projeto foi entregue em três sprints com backlog priorizado e protótipo em Figma.",
-            "category": "Projeto acadêmico",
-            "year": "2023",
+            "category": "Projeto Acadêmico",
+            "year": "2025",
             "status": "Concluído",
             "thumbnail": "./assets/imagens/ThumbProjetos/api-1-semestre/API1Semestre.png",
             "images": [
