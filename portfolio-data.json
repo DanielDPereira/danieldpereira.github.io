@@ -66,6 +66,7 @@
             "Minha motivação está em unir desenvolvimento backend, dados e IA para criar produtos úteis, com boa experiência para quem usa e base sólida para quem mantém."
         ],
         "highlights": [
+            "Certificado ISTQB® CTFL (Foundation Level) em teste de software",
             "Foco em Python e n8n para automação e integração inteligente",
             "Interesse forte em IA, pipelines, ETL e análises orientadas por dados",
             "Perfil jovem, curioso e orientado à evolução contínua"
@@ -933,5 +934,13 @@
                 }
             ]
         }
-    ]
+    ],
+    "featuredCertificate": {
+        "title": "CTFL — ISTQB® Certified Tester Foundation Level",
+        "issuer": "BSTQB — Brazilian Software Testing Qualifications Board",
+        "date": "2026-09-14",
+        "credentialId": "26-CTFL-16076-BR",
+        "description": "Certificação internacional de fundamentos de teste de software, que cobre técnicas de teste, gestão de testes e qualidade de software.",
+        "url": "https://bcr.bstqb.org.br/validate/26-CTFL-16076-BR"
+    }
 }

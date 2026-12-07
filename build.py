@@ -16,7 +16,7 @@ import json
 from pathlib import Path
 import re
 import sys
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 
 from validator import validate_portfolio_data
 
@@ -261,6 +261,46 @@ def render_certificates(certificates_list: List[Dict[str, Any]]) -> str:
     return "\n        ".join(items)
 
 
+def format_date_br(iso_date: str) -> str:
+    """Converte AAAA-MM-DD em DD/MM/AAAA; devolve o texto original se o formato for outro."""
+    parts = str(iso_date or "").strip().split("-")
+    if len(parts) == 3 and all(p.isdigit() for p in parts):
+        return f"{parts[2]}/{parts[1]}/{parts[0]}"
+    return str(iso_date or "").strip()
+
+
+def render_featured_certificate(cert: Dict[str, Any]) -> str:
+    if not isinstance(cert, dict) or not cert.get("title"):
+        return ""
+    title = safe_text(cert.get("title"))
+    issuer = safe_text(cert.get("issuer", ""))
+    date = safe_text(format_date_br(cert.get("date", "")))
+    cred_id = safe_text(cert.get("credentialId", ""))
+    description = safe_text(cert.get("description", ""))
+    url = safe_text(cert.get("url", ""))
+
+    meta_parts = [p for p in (issuer, f"Emitida em {date}" if date else "", f"ID {cred_id}" if cred_id else "") if p]
+    meta = " · ".join(meta_parts)
+    link = ""
+    if url.startswith("http"):
+        link = (
+            f'<a href="{url}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">'
+            f'Validar certificado <i class="ri-external-link-line"></i></a>'
+        )
+    return (
+        '<article class="featured-cert">'
+        '<div class="featured-cert-badge" aria-hidden="true"><i class="ri-award-fill"></i></div>'
+        '<div class="featured-cert-body">'
+        '<span class="featured-cert-tag">Certificação em destaque</span>'
+        f"<h3>{title}</h3>"
+        f'<p class="featured-cert-meta">{meta}</p>'
+        f'<p class="featured-cert-desc">{description}</p>'
+        f"{link}"
+        "</div>"
+        "</article>"
+    )
+
+
 def render_contact_actions(profile: Dict[str, Any]) -> str:
     socials = profile.get("socials", [])
     email = profile.get("email", "")
@@ -286,7 +326,7 @@ def render_contact_actions(profile: Dict[str, Any]) -> str:
     return "\n          ".join(actions)
 
 
-def build_json_ld(profile: Dict[str, Any]) -> str:
+def build_json_ld(profile: Dict[str, Any], featured_cert: Optional[Dict[str, Any]] = None) -> str:
     name = profile.get("name", "Daniel Dias Pereira")
     hero_desc = profile.get("heroDescription", "")
     socials = profile.get("socials", [])
@@ -319,6 +359,17 @@ def build_json_ld(profile: Dict[str, Any]) -> str:
         ],
         "sameAs": same_as,
     }
+    if isinstance(featured_cert, dict) and featured_cert.get("title"):
+        credential = {
+            "@type": "EducationalOccupationalCredential",
+            "name": featured_cert["title"],
+            "credentialCategory": "certification",
+        }
+        if featured_cert.get("url"):
+            credential["url"] = featured_cert["url"]
+        if featured_cert.get("issuer"):
+            credential["recognizedBy"] = {"@type": "Organization", "name": featured_cert["issuer"]}
+        json_ld_data["hasCredential"] = [credential]
     return json.dumps(json_ld_data, ensure_ascii=False, indent=2)
 
 
@@ -395,14 +446,14 @@ Sitemap: {SITE_URL}sitemap.xml
     print(f"[OK] robots.txt gerado com sucesso! ({output_path})")
 
 
-def update_head_seo(html_content: str, profile: Dict[str, Any]) -> str:
+def update_head_seo(html_content: str, profile: Dict[str, Any], featured_cert: Optional[Dict[str, Any]] = None) -> str:
     """Atualiza a seção <head> do index.html com metadados de SEO, OG, Twitter Card e JSON-LD."""
     name = safe_text(profile.get("name", "Daniel Dias Pereira"))
     eyebrow = safe_text(profile.get("heroEyebrow", "Dados • IA • Backend"))
     desc = safe_text(profile.get("heroDescription", ""))
     
     page_title = f"{name} | {eyebrow}"
-    json_ld_str = build_json_ld(profile)
+    json_ld_str = build_json_ld(profile, featured_cert)
 
     new_head_meta = f"""  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -493,7 +544,7 @@ def run_build(
     certificates = data.get("certificates", [])
 
     # 3. Pré-renderização de HTML das seções
-    html_content = update_head_seo(html_content, profile)
+    html_content = update_head_seo(html_content, profile, data.get("featuredCertificate"))
 
     html_content = replace_container_content(html_content, "brand-name", safe_text(profile.get("name", "")))
     html_content = replace_container_content(html_content, "hero-eyebrow", safe_text(profile.get("heroEyebrow", "")))
@@ -509,6 +560,7 @@ def run_build(
     html_content = replace_container_content(html_content, "experience-list", render_experiences(experiences))
     html_content = replace_container_content(html_content, "skills-grid", render_skills(skills))
     html_content = replace_container_content(html_content, "projects-grid", render_projects(projects))
+    html_content = replace_container_content(html_content, "featured-certificate", render_featured_certificate(data.get("featuredCertificate", {})))
     html_content = replace_container_content(html_content, "certificates-list", render_certificates(certificates))
 
     html_content = replace_container_content(html_content, "contact-message", safe_text(profile.get("contactMessage", "")))

@@ -1,5 +1,5 @@
 import { renderAbout } from './ui/about.js';
-import { renderCertificates } from './ui/certificates.js';
+import { renderCertificates, renderFeaturedCertificate } from './ui/certificates.js';
 import { renderEducation } from './ui/education.js';
 import { attachGlobalEvents } from './ui/events.js';
 import { renderExperiences } from './ui/experiences.js';
@@ -24,6 +24,7 @@ async function bootstrapPortfolio() {
     renderExperiences(data.experiences);
     renderSkills(data.skills);
     renderProjects(data.projects);
+    renderFeaturedCertificate(data.featuredCertificate);
     renderCertificates(data.certificates);
 
     // Re-aplica seletores de animação caso novos elementos tenham sido renderizados

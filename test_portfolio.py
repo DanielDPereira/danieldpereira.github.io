@@ -15,6 +15,7 @@ from build import (
     render_about,
     render_certificates,
     render_education,
+    render_featured_certificate,
     render_experiences,
     render_projects,
     render_skills,
@@ -32,6 +33,12 @@ class TestValidator(unittest.TestCase):
     def test_valid_portfolio_data(self):
         errors = validate_portfolio_data(self.valid_data)
         self.assertEqual(errors, [], "O JSON válido do portfólio não deve retornar nenhum erro.")
+
+    def test_featured_certificate_incomplete(self):
+        bad = dict(self.valid_data)
+        bad["featuredCertificate"] = {"title": "X"}
+        errors = validate_portfolio_data(bad)
+        self.assertTrue(any("featuredCertificate" in e for e in errors))
 
     def test_missing_section(self):
         invalid_data = dict(self.valid_data)
@@ -62,6 +69,20 @@ class TestBuildHTMLGenerators(unittest.TestCase):
     def setUp(self):
         with open("portfolio-data.json", "r", encoding="utf-8") as f:
             self.data = json.load(f)
+
+    def test_featured_certificate(self):
+        cert = self.data["featuredCertificate"]
+        html_out = render_featured_certificate(cert)
+        self.assertIn("CTFL", html_out)
+        self.assertIn("14/09/2026", html_out)
+        self.assertIn(html.escape(cert["credentialId"]), html_out)
+        self.assertIn(html.escape(cert["url"]), html_out)
+        self.assertEqual(render_featured_certificate({}), "")
+
+    def test_json_ld_has_credential(self):
+        ld = json.loads(build_json_ld(self.data["profile"], self.data["featuredCertificate"]))
+        self.assertEqual(ld["hasCredential"][0]["name"], self.data["featuredCertificate"]["title"])
+        self.assertNotIn("hasCredential", json.loads(build_json_ld(self.data["profile"])))
 
     def test_render_about(self):
         html_out = render_about(self.data["about"])
