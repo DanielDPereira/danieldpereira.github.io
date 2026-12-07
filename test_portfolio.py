@@ -18,6 +18,7 @@ from build import (
     render_featured_certificate,
     render_experiences,
     render_projects,
+    render_project_filters,
     render_skills,
     run_build,
     update_head_seo,
@@ -125,6 +126,18 @@ class TestBuildHTMLGenerators(unittest.TestCase):
         for item in self.data["certificates"]:
             self.assertIn(html.escape(item["title"]), html_out)
 
+    def test_project_filters(self):
+        html_out = render_project_filters(self.data["projects"])
+        self.assertIn('data-filter-category="all"', html_out)
+        self.assertIn('id="project-tech-filter"', html_out)
+        self.assertIn('id="project-search"', html_out)
+        cards = render_projects(self.data["projects"], "main") + render_projects(self.data["projects"], "fatec")
+        for item in self.data["projects"]:
+            self.assertTrue(item.get("filterCategory"), item["title"])
+        self.assertEqual(cards.count('<article class="project-card"'), len(self.data["projects"]))
+        self.assertIn('data-category="fatec"', render_projects(self.data["projects"], "fatec"))
+        self.assertNotIn('data-category="fatec"', render_projects(self.data["projects"], "main"))
+
     def test_chronological_descending_order(self):
         """Verifica se experiências, formação, projetos e certificados seguem ordem decrescente (mais recente primeiro)."""
         # Experiências: Atual/Nov 2025 antes de Abr 2025
@@ -135,11 +148,11 @@ class TestBuildHTMLGenerators(unittest.TestCase):
         self.assertIn("Fatec", self.data["education"][0].get("institution", ""))
         self.assertIn("OBMEP", self.data["education"][-1].get("institution", ""))
 
-        # Projetos: 2026 no topo (Brasil na Copa AI) e 2025 na base (API 1º Semestre)
-        self.assertEqual(self.data["projects"][0]["year"], "2026")
-        self.assertEqual(self.data["projects"][-1]["year"], "2025")
+        # Projetos: ordenados por relevância/tema (destaques primeiro); projetos Fatec agrupados no final
         self.assertEqual(self.data["projects"][0]["title"], "BacklogForge (Backlog com IA)")
-        self.assertEqual(self.data["projects"][-1]["title"], "Sistema de gestão de atestados e avaliação Scrum")
+        groups = [p.get("group") == "fatec" for p in self.data["projects"]]
+        first = groups.index(True)
+        self.assertTrue(all(groups[first:]) and not any(groups[:first]))
 
         # Certificados: 2022 no final
         self.assertIn("SENAI", self.data["certificates"][-1].get("title", ""))

@@ -4,7 +4,7 @@ import { renderEducation } from './ui/education.js';
 import { attachGlobalEvents } from './ui/events.js';
 import { renderExperiences } from './ui/experiences.js';
 import { renderProfile } from './ui/profile.js';
-import { renderProjects } from './ui/projects.js';
+import { initProjectFilters, renderProjects } from './ui/projects.js';
 import { applyRevealAttributes, initScrollReveal } from './ui/reveal.js';
 import { renderSkills } from './ui/skills.js';
 import { loadPortfolioData } from './services/portfolio-data-service.js';
@@ -14,6 +14,7 @@ async function bootstrapPortfolio() {
   applyRevealAttributes();
   initScrollReveal();
   attachGlobalEvents();
+  initProjectFilters();
 
   try {
     const data = await loadPortfolioData();
@@ -24,6 +25,7 @@ async function bootstrapPortfolio() {
     renderExperiences(data.experiences);
     renderSkills(data.skills);
     renderProjects(data.projects);
+    initProjectFilters();
     renderFeaturedCertificate(data.featuredCertificate);
     renderCertificates(data.certificates);
 

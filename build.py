@@ -211,11 +211,81 @@ def render_skills(skills_list: List[Dict[str, Any]]) -> str:
     return "\n        ".join(items)
 
 
-def render_projects(projects_list: List[Dict[str, Any]]) -> str:
+FILTER_CATEGORY_LABELS = {
+    "IA": "IA",
+    "Dados": "Dados",
+    "Automação": "Automação",
+    "Web": "Web",
+    "Ferramentas": "Ferramentas",
+    "Fatec": "Fatec (API)",
+}
+# Tecnologias oferecidas no filtro (ordem de exibição); só aparecem se houver projetos suficientes
+TECH_FILTER_WHITELIST = ["Python", "Java", "JavaScript", "TypeScript", "React", "Node.js", "FastAPI", "n8n", "Ollama", "MySQL"]
+MIN_PROJECTS_PER_TECH_FILTER = 2
+
+
+def _slug(value: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", str(value).strip().lower()).strip("-")
+
+
+def render_project_filters(projects_list: List[Dict[str, Any]]) -> str:
+    """Barra de filtros (categorias, tecnologia e busca) derivada dos dados dos projetos."""
+    if not isinstance(projects_list, list) or not projects_list:
+        return ""
+
+    counts: Dict[str, int] = {}
+    tech_counts: Dict[str, int] = {}
+    for item in projects_list:
+        cat = item.get("filterCategory")
+        if cat:
+            counts[cat] = counts.get(cat, 0) + 1
+        for t in item.get("technologies", []) or []:
+            tech_counts[t] = tech_counts.get(t, 0) + 1
+
+    chips = [f'<button type="button" class="filter-chip active" data-filter-category="all" aria-pressed="true">Todos <span>{len(projects_list)}</span></button>']
+    for key, label in FILTER_CATEGORY_LABELS.items():
+        if key in counts:
+            chips.append(
+                f'<button type="button" class="filter-chip" data-filter-category="{_slug(key)}" aria-pressed="false">'
+                f"{safe_text(label)} <span>{counts[key]}</span></button>"
+            )
+
+    techs = [t for t in TECH_FILTER_WHITELIST if tech_counts.get(t, 0) >= MIN_PROJECTS_PER_TECH_FILTER]
+    options = ['<option value="all">Todas as tecnologias</option>'] + [
+        f'<option value="{safe_text(t.lower())}">{safe_text(t)} ({tech_counts[t]})</option>' for t in techs
+    ]
+
+    chips_html = ("\n          ").join(chips)
+    options_html = ("\n            ").join(options)
+    return (
+        '<div class="filter-chips" role="group" aria-label="Filtrar projetos por categoria">\n          '
+        + chips_html
+        + '\n        </div>\n'
+        '        <div class="filter-controls">\n'
+        '          <label class="sr-only" for="project-tech-filter">Filtrar por tecnologia</label>\n'
+        '          <select id="project-tech-filter" class="filter-select">\n            '
+        + options_html
+        + '\n          </select>\n'
+        '          <label class="sr-only" for="project-search">Buscar projetos</label>\n'
+        '          <input id="project-search" class="filter-search" type="search" '
+        'placeholder="Buscar projeto ou tecnologia..." autocomplete="off">\n'
+        '        </div>\n'
+        '        <p id="project-filter-empty" class="muted" hidden>Nenhum projeto encontrado com esses filtros.</p>'
+    )
+
+
+def render_projects(projects_list: List[Dict[str, Any]], group: Optional[str] = None) -> str:
+    """Renderiza cards. group='fatec' só os do grupo; group='main' os demais; None todos.
+    O data-project-index sempre é o índice global no array (usado pelo modal)."""
     if not isinstance(projects_list, list):
         return ""
     items = []
     for idx, item in enumerate(projects_list):
+        in_group = item.get("group") == "fatec"
+        if group == "fatec" and not in_group:
+            continue
+        if group == "main" and in_group:
+            continue
         thumb = safe_text(item.get("thumbnail", ""))
         title = safe_text(item.get("title", ""))
         cat = safe_text(item.get("category", ""))
@@ -228,8 +298,14 @@ def render_projects(projects_list: List[Dict[str, Any]]) -> str:
             chips = "\n            ".join([f'<span class="chip">{safe_text(t)}</span>' for t in techs[:3]])
             chips_html = f'\n          <div class="chip-list">\n            {chips}\n          </div>'
 
+        all_techs = [str(t).lower() for t in techs] if isinstance(techs, list) else []
+        category_attr = _slug(item.get("filterCategory", ""))
+        search_attr = safe_text(" ".join([title, desc] + all_techs).lower())
+        techs_attr = safe_text("|".join(all_techs))
+
         card = (
-            f'<article class="project-card" data-project-index="{idx}">\n'
+            f'<article class="project-card" data-project-index="{idx}" data-category="{category_attr}" '
+            f'data-techs="{techs_attr}" data-search="{search_attr}">\n'
             f'          <img src="{thumb}" alt="Thumbnail do projeto {title}" loading="lazy">\n'
             f'          <div class="project-body">\n'
             f'            <p class="project-meta">{cat} • {year}</p>\n'
@@ -559,7 +635,9 @@ def run_build(
     html_content = replace_container_content(html_content, "education-list", render_education(education))
     html_content = replace_container_content(html_content, "experience-list", render_experiences(experiences))
     html_content = replace_container_content(html_content, "skills-grid", render_skills(skills))
-    html_content = replace_container_content(html_content, "projects-grid", render_projects(projects))
+    html_content = replace_container_content(html_content, "project-filters", render_project_filters(projects))
+    html_content = replace_container_content(html_content, "projects-grid", render_projects(projects, "main"))
+    html_content = replace_container_content(html_content, "fatec-grid", render_projects(projects, "fatec"))
     html_content = replace_container_content(html_content, "featured-certificate", render_featured_certificate(data.get("featuredCertificate", {})))
     html_content = replace_container_content(html_content, "certificates-list", render_certificates(certificates))
 

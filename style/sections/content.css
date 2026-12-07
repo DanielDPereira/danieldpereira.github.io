@@ -263,3 +263,107 @@
   justify-content: flex-end;
   flex-wrap: wrap;
 }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.project-card[hidden],
+.fatec-block[hidden] {
+  display: none;
+}
+
+.project-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: 1.4rem;
+}
+
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgba(132, 182, 255, 0.32);
+  background: rgba(53, 88, 144, 0.18);
+  color: #e7f0ff;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.filter-chip span {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.filter-chip:hover {
+  border-color: rgba(132, 182, 255, 0.6);
+  transform: translateY(-1px);
+}
+
+.filter-chip.active {
+  background: rgba(94, 160, 255, 0.34);
+  border-color: rgba(132, 182, 255, 0.75);
+}
+
+.filter-chip:focus-visible,
+.filter-select:focus-visible,
+.filter-search:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.filter-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.filter-select,
+.filter-search {
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.7rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: #e7f0ff;
+  font: inherit;
+  font-size: 0.88rem;
+}
+
+.filter-search {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.fatec-block {
+  margin-top: 2.4rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--border);
+}
+
+.fatec-head {
+  margin-bottom: 1.1rem;
+}
+
+.fatec-head h3 {
+  margin: 0.2rem 0 0.4rem;
+  font-size: 1.25rem;
+}

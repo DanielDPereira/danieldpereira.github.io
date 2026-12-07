@@ -355,8 +355,37 @@
           <p class="eyebrow">Projetos</p>
           <h2>Projetos em destaque</h2>
         </div>
+        <div id="project-filters" class="project-filters">
+        <div class="filter-chips" role="group" aria-label="Filtrar projetos por categoria">
+          <button type="button" class="filter-chip active" data-filter-category="all" aria-pressed="true">Todos <span>25</span></button>
+          <button type="button" class="filter-chip" data-filter-category="ia" aria-pressed="false">IA <span>5</span></button>
+          <button type="button" class="filter-chip" data-filter-category="dados" aria-pressed="false">Dados <span>5</span></button>
+          <button type="button" class="filter-chip" data-filter-category="automa-o" aria-pressed="false">Automação <span>3</span></button>
+          <button type="button" class="filter-chip" data-filter-category="web" aria-pressed="false">Web <span>2</span></button>
+          <button type="button" class="filter-chip" data-filter-category="ferramentas" aria-pressed="false">Ferramentas <span>4</span></button>
+          <button type="button" class="filter-chip" data-filter-category="fatec" aria-pressed="false">Fatec (API) <span>6</span></button>
+        </div>
+        <div class="filter-controls">
+          <label class="sr-only" for="project-tech-filter">Filtrar por tecnologia</label>
+          <select id="project-tech-filter" class="filter-select">
+            <option value="all">Todas as tecnologias</option>
+            <option value="python">Python (14)</option>
+            <option value="java">Java (3)</option>
+            <option value="javascript">JavaScript (8)</option>
+            <option value="react">React (3)</option>
+            <option value="node.js">Node.js (2)</option>
+            <option value="fastapi">FastAPI (3)</option>
+            <option value="n8n">n8n (2)</option>
+            <option value="ollama">Ollama (3)</option>
+            <option value="mysql">MySQL (3)</option>
+          </select>
+          <label class="sr-only" for="project-search">Buscar projetos</label>
+          <input id="project-search" class="filter-search" type="search" placeholder="Buscar projeto ou tecnologia..." autocomplete="off">
+        </div>
+        <p id="project-filter-empty" class="muted" hidden>Nenhum projeto encontrado com esses filtros.</p>
+      </div>
         <div id="projects-grid" class="projects-grid">
-        <article class="project-card" data-project-index="0">
+        <article class="project-card" data-project-index="0" data-category="ia" data-techs="java|spring boot|spring ai|gemini" data-search="backlogforge (backlog com ia) plataforma web que gera product backlogs estruturados (épicos, histórias, tarefas e sprints) a partir de documentação em pdf usando spring ai e gemini. java spring boot spring ai gemini">
           <img src="./assets/imagens/ThumbProjetos/backlogforge/formulario.jpg" alt="Thumbnail do projeto BacklogForge (Backlog com IA)" loading="lazy">
           <div class="project-body">
             <p class="project-meta">IA e Automação • 2026</p>
@@ -370,21 +399,7 @@
           </div>
           <button class="btn btn-ghost project-open" data-project-index="0">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="1">
-          <img src="./assets/imagens/ThumbProjetos/local-llm-bench/comparativo.jpg" alt="Thumbnail do projeto Local LLM Bench" loading="lazy">
-          <div class="project-body">
-            <p class="project-meta">IA e NLP • 2026</p>
-            <h3>Local LLM Bench</h3>
-            <p>Dashboard local para comparar modelos Ollama por TTFT, tokens/s, tempo total e consumo de CPU, RAM e GPU.</p>
-          <div class="chip-list">
-            <span class="chip">Python</span>
-            <span class="chip">FastAPI</span>
-            <span class="chip">Ollama</span>
-          </div>
-          </div>
-          <button class="btn btn-ghost project-open" data-project-index="1">Ver detalhes</button>
-        </article>
-        <article class="project-card" data-project-index="2">
+        <article class="project-card" data-project-index="1" data-category="ia" data-techs="python|fastapi|ollama|ast" data-search="repoanalyzer ferramenta local que analisa repositórios github com análise estática e um llm executado no ollama, gerando um relatório técnico em markdown. python fastapi ollama ast">
           <img src="./assets/imagens/ThumbProjetos/repoanalyzer/analise-em-andamento.jpg" alt="Thumbnail do projeto RepoAnalyzer" loading="lazy">
           <div class="project-body">
             <p class="project-meta">IA e NLP • 2026</p>
@@ -396,23 +411,37 @@
             <span class="chip">Ollama</span>
           </div>
           </div>
-          <button class="btn btn-ghost project-open" data-project-index="2">Ver detalhes</button>
+          <button class="btn btn-ghost project-open" data-project-index="1">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="3">
-          <img src="./assets/imagens/ThumbProjetos/n8n-local-sync/comandos.jpg" alt="Thumbnail do projeto n8n-local-sync (PyPI Package)" loading="lazy">
+        <article class="project-card" data-project-index="2" data-category="ia" data-techs="python|fastapi|ollama|chart.js" data-search="local llm bench dashboard local para comparar modelos ollama por ttft, tokens/s, tempo total e consumo de cpu, ram e gpu. python fastapi ollama chart.js">
+          <img src="./assets/imagens/ThumbProjetos/local-llm-bench/comparativo.jpg" alt="Thumbnail do projeto Local LLM Bench" loading="lazy">
           <div class="project-body">
-            <p class="project-meta">Ferramenta &amp; Biblioteca • 2026</p>
-            <h3>n8n-local-sync (PyPI Package)</h3>
-            <p>CLI em Python, publicada no PyPI, para versionar, validar e sincronizar workflows do n8n com Git.</p>
+            <p class="project-meta">IA e NLP • 2026</p>
+            <h3>Local LLM Bench</h3>
+            <p>Dashboard local para comparar modelos Ollama por TTFT, tokens/s, tempo total e consumo de CPU, RAM e GPU.</p>
           <div class="chip-list">
             <span class="chip">Python</span>
-            <span class="chip">n8n</span>
-            <span class="chip">Git</span>
+            <span class="chip">FastAPI</span>
+            <span class="chip">Ollama</span>
+          </div>
+          </div>
+          <button class="btn btn-ghost project-open" data-project-index="2">Ver detalhes</button>
+        </article>
+        <article class="project-card" data-project-index="3" data-category="ia" data-techs="python|langchain|rag|gemini api|llms|chromadb|streamlit" data-search="brasil na copa ai (rag chatbot) chatbot com ia e rag (retrieval-augmented generation) para responder sobre o histórico e estatísticas da seleção brasileira em copas do mundo. python langchain rag gemini api llms chromadb streamlit">
+          <img src="./assets/imagens/ThumbProjetos/brasil-na-copa-ai/Captura de Tela (152).png" alt="Thumbnail do projeto Brasil na Copa AI (RAG Chatbot)" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta">IA e NLP • 2026</p>
+            <h3>Brasil na Copa AI (RAG Chatbot)</h3>
+            <p>Chatbot com IA e RAG (Retrieval-Augmented Generation) para responder sobre o histórico e estatísticas da seleção brasileira em Copas do Mundo.</p>
+          <div class="chip-list">
+            <span class="chip">Python</span>
+            <span class="chip">LangChain</span>
+            <span class="chip">RAG</span>
           </div>
           </div>
           <button class="btn btn-ghost project-open" data-project-index="3">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="4">
+        <article class="project-card" data-project-index="4" data-category="automa-o" data-techs="javascript|indexeddb|html5|css3|clp" data-search="decapeparam aplicação web offline que gera o arquivo de parâmetros de decape para o clp da máquina sa01, com receitas, histórico de troca de faca e cadastro de part numbers. javascript indexeddb html5 css3 clp">
           <img src="./assets/imagens/ThumbProjetos/decapeparam/receitas.jpg" alt="Thumbnail do projeto DecapeParam" loading="lazy">
           <div class="project-body">
             <p class="project-meta">Automação Industrial • 2026</p>
@@ -426,49 +455,21 @@
           </div>
           <button class="btn btn-ghost project-open" data-project-index="4">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="5">
-          <img src="./assets/imagens/ThumbProjetos/api-4-semestre/backlog-tree.jpg" alt="Thumbnail do projeto Sinapse — Base de Requisitos e Conhecimento (API 4º Sem.)" loading="lazy">
+        <article class="project-card" data-project-index="5" data-category="automa-o" data-techs="python|n8n|git|ci/cd|cli" data-search="n8n-local-sync (pypi package) cli em python, publicada no pypi, para versionar, validar e sincronizar workflows do n8n com git. python n8n git ci/cd cli">
+          <img src="./assets/imagens/ThumbProjetos/n8n-local-sync/comandos.jpg" alt="Thumbnail do projeto n8n-local-sync (PyPI Package)" loading="lazy">
           <div class="project-body">
-            <p class="project-meta">Projeto Acadêmico • 2026</p>
-            <h3>Sinapse — Base de Requisitos e Conhecimento (API 4º Sem.)</h3>
-            <p>Plataforma para organizar requisitos de software em backlog hierárquico (épico, feature, PBI), com base de conhecimento e IA local. Projeto Integrador com a PRO4TECH.</p>
+            <p class="project-meta">Ferramenta &amp; Biblioteca • 2026</p>
+            <h3>n8n-local-sync (PyPI Package)</h3>
+            <p>CLI em Python, publicada no PyPI, para versionar, validar e sincronizar workflows do n8n com Git.</p>
           <div class="chip-list">
-            <span class="chip">React</span>
-            <span class="chip">Node.js</span>
             <span class="chip">Python</span>
+            <span class="chip">n8n</span>
+            <span class="chip">Git</span>
           </div>
           </div>
           <button class="btn btn-ghost project-open" data-project-index="5">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="6">
-          <img src="./assets/imagens/ThumbProjetos/api-3-semestre/dashboard.jpg" alt="Thumbnail do projeto Mapa de Oportunidade para Crédito Inclusivo (API 3º Sem.)" loading="lazy">
-          <div class="project-body">
-            <p class="project-meta">Projeto Acadêmico • 2026</p>
-            <h3>Mapa de Oportunidade para Crédito Inclusivo (API 3º Sem.)</h3>
-            <p>Plataforma de análise de crédito com dados públicos do Banco Central: mapa do Brasil por score de oportunidade, simulação Monte Carlo e assistente de IA. Projeto Integrador com a DM.</p>
-          <div class="chip-list">
-            <span class="chip">React</span>
-            <span class="chip">NestJS</span>
-            <span class="chip">FastAPI</span>
-          </div>
-          </div>
-          <button class="btn btn-ghost project-open" data-project-index="6">Ver detalhes</button>
-        </article>
-        <article class="project-card" data-project-index="7">
-          <img src="./assets/imagens/ThumbProjetos/brasil-na-copa-ai/Captura de Tela (152).png" alt="Thumbnail do projeto Brasil na Copa AI (RAG Chatbot)" loading="lazy">
-          <div class="project-body">
-            <p class="project-meta">IA e NLP • 2026</p>
-            <h3>Brasil na Copa AI (RAG Chatbot)</h3>
-            <p>Chatbot com IA e RAG (Retrieval-Augmented Generation) para responder sobre o histórico e estatísticas da seleção brasileira em Copas do Mundo.</p>
-          <div class="chip-list">
-            <span class="chip">Python</span>
-            <span class="chip">LangChain</span>
-            <span class="chip">RAG</span>
-          </div>
-          </div>
-          <button class="btn btn-ghost project-open" data-project-index="7">Ver detalhes</button>
-        </article>
-        <article class="project-card" data-project-index="8">
+        <article class="project-card" data-project-index="6" data-category="ferramentas" data-techs="python|pypi|jupyter|llms|cli" data-search="ipynbcleaner (pypi package) ferramenta e pacote python publicado no pypi para limpeza e otimização de arquivos jupyter notebook (.ipynb) para compartilhamento eficiente com llms. python pypi jupyter llms cli">
           <img src="./assets/imagens/ThumbProjetos/ipynbCleaner/1.png" alt="Thumbnail do projeto ipynbCleaner (PyPI Package)" loading="lazy">
           <div class="project-body">
             <p class="project-meta">Ferramenta &amp; Biblioteca • 2026</p>
@@ -480,23 +481,9 @@
             <span class="chip">Jupyter</span>
           </div>
           </div>
-          <button class="btn btn-ghost project-open" data-project-index="8">Ver detalhes</button>
+          <button class="btn btn-ghost project-open" data-project-index="6">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="9">
-          <img src="./assets/imagens/ThumbProjetos/aerocode/av3-dashboard.jpg" alt="Thumbnail do projeto Aerocode — Gestão Industrial de Aeronaves (AV3 Fullstack)" loading="lazy">
-          <div class="project-body">
-            <p class="project-meta">Projeto Acadêmico • 2026</p>
-            <h3>Aerocode — Gestão Industrial de Aeronaves (AV3 Fullstack)</h3>
-            <p>Sistema fullstack de gestão da produção aeronáutica (aeronaves, peças, etapas, testes e relatórios), com API REST autenticada, controle de acesso por perfil e interface React. Evoluiu em 3 versões: AV1 (CLI), AV2 (front-end) e AV3 (fullstack completo).</p>
-          <div class="chip-list">
-            <span class="chip">React</span>
-            <span class="chip">TypeScript</span>
-            <span class="chip">Node.js</span>
-          </div>
-          </div>
-          <button class="btn btn-ghost project-open" data-project-index="9">Ver detalhes</button>
-        </article>
-        <article class="project-card" data-project-index="10">
+        <article class="project-card" data-project-index="7" data-category="dados" data-techs="python|tesseract ocr|opencv|pdf processing" data-search="pdf ocr reader sistema de extração e reconhecimento óptico de caracteres (ocr) em arquivos pdf digitalizados utilizando tesseract e python. python tesseract ocr opencv pdf processing">
           <img src="./assets/imagens/ThumbProjetos/pdf-ocr-reader/resposta.jpg" alt="Thumbnail do projeto PDF OCR Reader" loading="lazy">
           <div class="project-body">
             <p class="project-meta">Engenharia de Dados • 2026</p>
@@ -508,65 +495,9 @@
             <span class="chip">OpenCV</span>
           </div>
           </div>
-          <button class="btn btn-ghost project-open" data-project-index="10">Ver detalhes</button>
+          <button class="btn btn-ghost project-open" data-project-index="7">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="11">
-          <img src="./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg" alt="Thumbnail do projeto Gerenciador de Usuários JavaFX &amp; MySQL" loading="lazy">
-          <div class="project-body">
-            <p class="project-meta">Projeto Acadêmico • 2026</p>
-            <h3>Gerenciador de Usuários JavaFX &amp; MySQL</h3>
-            <p>Sistema desktop em Java com JavaFX e MySQL para administração de usuários, aplicando POO, padrão DAO e criptografia BCrypt.</p>
-          <div class="chip-list">
-            <span class="chip">Java</span>
-            <span class="chip">JavaFX</span>
-            <span class="chip">MySQL</span>
-          </div>
-          </div>
-          <button class="btn btn-ghost project-open" data-project-index="11">Ver detalhes</button>
-        </article>
-        <article class="project-card" data-project-index="12">
-          <img src="./assets/imagens/ThumbProjetos/fii-monitor/posicao.jpg" alt="Thumbnail do projeto FII Monitor (Gestão de FIIs)" loading="lazy">
-          <div class="project-body">
-            <p class="project-meta">Finanças e Dados • 2026</p>
-            <h3>FII Monitor (Gestão de FIIs)</h3>
-            <p>Gerenciador de carteiras de Fundos de Investimento Imobiliário (FIIs) com análise de dividendos, cotações e métricas da B3 via yfinance.</p>
-          <div class="chip-list">
-            <span class="chip">Python</span>
-            <span class="chip">yfinance</span>
-            <span class="chip">B3</span>
-          </div>
-          </div>
-          <button class="btn btn-ghost project-open" data-project-index="12">Ver detalhes</button>
-        </article>
-        <article class="project-card" data-project-index="13">
-          <img src="./assets/imagens/ThumbProjetos/balancify/Captura de Tela (137).png" alt="Thumbnail do projeto Balancify (Estruturador Patrimonial)" loading="lazy">
-          <div class="project-body">
-            <p class="project-meta">Finanças e Dados • 2026</p>
-            <h3>Balancify (Estruturador Patrimonial)</h3>
-            <p>Plataforma em Python para estruturação e análise de balanço patrimonial com relatórios dinâmicos e indicadores econômicos.</p>
-          <div class="chip-list">
-            <span class="chip">Python</span>
-            <span class="chip">Pandas</span>
-            <span class="chip">Financial Analysis</span>
-          </div>
-          </div>
-          <button class="btn btn-ghost project-open" data-project-index="13">Ver detalhes</button>
-        </article>
-        <article class="project-card" data-project-index="14">
-          <img src="./assets/imagens/ThumbProjetos/crypto-miner-pulse/CryptoMinerPulse.png" alt="Thumbnail do projeto Crypto Miner Pulse" loading="lazy">
-          <div class="project-body">
-            <p class="project-meta">Dashboard de Dados • 2025</p>
-            <h3>Crypto Miner Pulse</h3>
-            <p>Dashboard web interativo para monitoramento em tempo real de mineração de criptomoedas, consumindo a API local do XMRig e exibindo métricas operacionais em painéis visuais.</p>
-          <div class="chip-list">
-            <span class="chip">JavaScript</span>
-            <span class="chip">Dashboard</span>
-            <span class="chip">API</span>
-          </div>
-          </div>
-          <button class="btn btn-ghost project-open" data-project-index="14">Ver detalhes</button>
-        </article>
-        <article class="project-card" data-project-index="15">
+        <article class="project-card" data-project-index="8" data-category="dados" data-techs="python|etl|api banco central|pandas|data visualization" data-search="monitor de juro real (etl financeiro) pipeline etl em python que coleta dados do banco central do brasil, calcula o juro real da renda fixa e gera visualizações históricas para análise financeira. python etl api banco central pandas data visualization">
           <img src="./assets/imagens/ThumbProjetos/etl-juro-real/ETL Juro Real.png" alt="Thumbnail do projeto Monitor de Juro Real (ETL Financeiro)" loading="lazy">
           <div class="project-body">
             <p class="project-meta">Engenharia de Dados • 2025</p>
@@ -578,23 +509,37 @@
             <span class="chip">API Banco Central</span>
           </div>
           </div>
-          <button class="btn btn-ghost project-open" data-project-index="15">Ver detalhes</button>
+          <button class="btn btn-ghost project-open" data-project-index="8">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="16">
-          <img src="./assets/imagens/ThumbProjetos/json-toon-converter/JSON - TOON converter n8n.png" alt="Thumbnail do projeto JSON → TOON Converter (n8n)" loading="lazy">
+        <article class="project-card" data-project-index="9" data-category="dados" data-techs="python|yfinance|b3|pandas|financial analysis" data-search="fii monitor (gestão de fiis) gerenciador de carteiras de fundos de investimento imobiliário (fiis) com análise de dividendos, cotações e métricas da b3 via yfinance. python yfinance b3 pandas financial analysis">
+          <img src="./assets/imagens/ThumbProjetos/fii-monitor/posicao.jpg" alt="Thumbnail do projeto FII Monitor (Gestão de FIIs)" loading="lazy">
           <div class="project-body">
-            <p class="project-meta">Automação e IA • 2025</p>
-            <h3>JSON → TOON Converter (n8n)</h3>
-            <p>Workflow no n8n que converte estruturas JSON para o formato TOON, reduzindo o consumo de tokens e melhorando a qualidade de contexto em pipelines com agentes de IA.</p>
+            <p class="project-meta">Finanças e Dados • 2026</p>
+            <h3>FII Monitor (Gestão de FIIs)</h3>
+            <p>Gerenciador de carteiras de Fundos de Investimento Imobiliário (FIIs) com análise de dividendos, cotações e métricas da B3 via yfinance.</p>
           <div class="chip-list">
-            <span class="chip">n8n</span>
-            <span class="chip">JSON</span>
-            <span class="chip">Automação</span>
+            <span class="chip">Python</span>
+            <span class="chip">yfinance</span>
+            <span class="chip">B3</span>
           </div>
           </div>
-          <button class="btn btn-ghost project-open" data-project-index="16">Ver detalhes</button>
+          <button class="btn btn-ghost project-open" data-project-index="9">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="17">
+        <article class="project-card" data-project-index="10" data-category="dados" data-techs="python|pandas|financial analysis|data analytics" data-search="balancify (estruturador patrimonial) plataforma em python para estruturação e análise de balanço patrimonial com relatórios dinâmicos e indicadores econômicos. python pandas financial analysis data analytics">
+          <img src="./assets/imagens/ThumbProjetos/balancify/Captura de Tela (137).png" alt="Thumbnail do projeto Balancify (Estruturador Patrimonial)" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta">Finanças e Dados • 2026</p>
+            <h3>Balancify (Estruturador Patrimonial)</h3>
+            <p>Plataforma em Python para estruturação e análise de balanço patrimonial com relatórios dinâmicos e indicadores econômicos.</p>
+          <div class="chip-list">
+            <span class="chip">Python</span>
+            <span class="chip">Pandas</span>
+            <span class="chip">Financial Analysis</span>
+          </div>
+          </div>
+          <button class="btn btn-ghost project-open" data-project-index="10">Ver detalhes</button>
+        </article>
+        <article class="project-card" data-project-index="11" data-category="ia" data-techs="python|flask|spacy|pymupdf|beautifulsoup|javascript|chart.js" data-search="palavrometria analisador web de textos com pln que extrai estatísticas linguísticas, palavras-chave, entidades nomeadas, legibilidade e gráficos — a partir de texto colado, url ou arquivo. python flask spacy pymupdf beautifulsoup javascript chart.js">
           <img src="https://github.com/DanielDPereira/PalavrometrIA/blob/main/PalavrometrIA%20GIF.gif?raw=true" alt="Thumbnail do projeto PalavrometrIA" loading="lazy">
           <div class="project-body">
             <p class="project-meta">IA e NLP • 2025</p>
@@ -606,9 +551,37 @@
             <span class="chip">SpaCy</span>
           </div>
           </div>
-          <button class="btn btn-ghost project-open" data-project-index="17">Ver detalhes</button>
+          <button class="btn btn-ghost project-open" data-project-index="11">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="18">
+        <article class="project-card" data-project-index="12" data-category="automa-o" data-techs="n8n|json|automação|ia" data-search="json → toon converter (n8n) workflow no n8n que converte estruturas json para o formato toon, reduzindo o consumo de tokens e melhorando a qualidade de contexto em pipelines com agentes de ia. n8n json automação ia">
+          <img src="./assets/imagens/ThumbProjetos/json-toon-converter/JSON - TOON converter n8n.png" alt="Thumbnail do projeto JSON → TOON Converter (n8n)" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta">Automação e IA • 2025</p>
+            <h3>JSON → TOON Converter (n8n)</h3>
+            <p>Workflow no n8n que converte estruturas JSON para o formato TOON, reduzindo o consumo de tokens e melhorando a qualidade de contexto em pipelines com agentes de IA.</p>
+          <div class="chip-list">
+            <span class="chip">n8n</span>
+            <span class="chip">JSON</span>
+            <span class="chip">Automação</span>
+          </div>
+          </div>
+          <button class="btn btn-ghost project-open" data-project-index="12">Ver detalhes</button>
+        </article>
+        <article class="project-card" data-project-index="13" data-category="dados" data-techs="javascript|dashboard|api|visualização de dados" data-search="crypto miner pulse dashboard web interativo para monitoramento em tempo real de mineração de criptomoedas, consumindo a api local do xmrig e exibindo métricas operacionais em painéis visuais. javascript dashboard api visualização de dados">
+          <img src="./assets/imagens/ThumbProjetos/crypto-miner-pulse/CryptoMinerPulse.png" alt="Thumbnail do projeto Crypto Miner Pulse" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta">Dashboard de Dados • 2025</p>
+            <h3>Crypto Miner Pulse</h3>
+            <p>Dashboard web interativo para monitoramento em tempo real de mineração de criptomoedas, consumindo a API local do XMRig e exibindo métricas operacionais em painéis visuais.</p>
+          <div class="chip-list">
+            <span class="chip">JavaScript</span>
+            <span class="chip">Dashboard</span>
+            <span class="chip">API</span>
+          </div>
+          </div>
+          <button class="btn btn-ghost project-open" data-project-index="13">Ver detalhes</button>
+        </article>
+        <article class="project-card" data-project-index="14" data-category="ferramentas" data-techs="javascript|html|css|qrcode.js" data-search="qr code generator gerador de qr code 100% client-side que cria códigos estáticos, gratuitos e sem expiração diretamente no navegador, sem envio de dados a servidores externos. javascript html css qrcode.js">
           <img src="./assets/imagens/ThumbProjetos/qr-code-generator/QrCodeJS.png" alt="Thumbnail do projeto QR Code Generator" loading="lazy">
           <div class="project-body">
             <p class="project-meta">Ferramenta web • 2025</p>
@@ -620,51 +593,9 @@
             <span class="chip">CSS</span>
           </div>
           </div>
-          <button class="btn btn-ghost project-open" data-project-index="18">Ver detalhes</button>
+          <button class="btn btn-ghost project-open" data-project-index="14">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="19">
-          <img src="https://github.com/DanielDPereira/PasseioDoCavalo/blob/main/Passeio%20do%20Cavalo%20GIF.gif?raw=true" alt="Thumbnail do projeto Passeio do Cavalo" loading="lazy">
-          <div class="project-body">
-            <p class="project-meta">Algoritmos • 2024</p>
-            <h3>Passeio do Cavalo</h3>
-            <p>Implementação em Python do clássico problema do Passeio do Cavalo, que percorre todas as casas de um tabuleiro de xadrez 8×8 sem repetição.</p>
-          <div class="chip-list">
-            <span class="chip">Python</span>
-            <span class="chip">Algoritmos</span>
-            <span class="chip">Backtracking</span>
-          </div>
-          </div>
-          <button class="btn btn-ghost project-open" data-project-index="19">Ver detalhes</button>
-        </article>
-        <article class="project-card" data-project-index="20">
-          <img src="./assets/imagens/ThumbProjetos/portfolio-pessoal/PortfólioPrint.png" alt="Thumbnail do projeto Portfólio Pessoal" loading="lazy">
-          <div class="project-body">
-            <p class="project-meta">Portfólio • 2025</p>
-            <h3>Portfólio Pessoal</h3>
-            <p>Site de portfólio desenvolvido do zero com HTML, CSS e JavaScript para apresentar minha trajetória, habilidades técnicas e projetos de forma profissional.</p>
-          <div class="chip-list">
-            <span class="chip">HTML</span>
-            <span class="chip">CSS</span>
-            <span class="chip">JavaScript</span>
-          </div>
-          </div>
-          <button class="btn btn-ghost project-open" data-project-index="20">Ver detalhes</button>
-        </article>
-        <article class="project-card" data-project-index="21">
-          <img src="./assets/imagens/ThumbProjetos/bootcamp-btg/ProjetoBTG.png" alt="Thumbnail do projeto Site de Vagas BTG Pactual" loading="lazy">
-          <div class="project-body">
-            <p class="project-meta">Bootcamp • 2023</p>
-            <h3>Site de Vagas BTG Pactual</h3>
-            <p>Portal de vagas de emprego desenvolvido em equipe durante o Bootcamp da Inteli, com foco em experiência de navegação e organização ágil por sprints.</p>
-          <div class="chip-list">
-            <span class="chip">HTML</span>
-            <span class="chip">CSS</span>
-            <span class="chip">JavaScript</span>
-          </div>
-          </div>
-          <button class="btn btn-ghost project-open" data-project-index="21">Ver detalhes</button>
-        </article>
-        <article class="project-card" data-project-index="22">
+        <article class="project-card" data-project-index="15" data-category="ferramentas" data-techs="javascript|html|css" data-search="cálculos com datas calculadora web para calcular diferenças entre datas ou a distância em dias a partir da data atual, com interface simples e responsiva. javascript html css">
           <img src="./assets/imagens/ThumbProjetos/calculos-com-datas/ProjetoDatas.png" alt="Thumbnail do projeto Cálculos com Datas" loading="lazy">
           <div class="project-body">
             <p class="project-meta">Ferramenta web • 2023</p>
@@ -676,9 +607,87 @@
             <span class="chip">CSS</span>
           </div>
           </div>
-          <button class="btn btn-ghost project-open" data-project-index="22">Ver detalhes</button>
+          <button class="btn btn-ghost project-open" data-project-index="15">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="23">
+        <article class="project-card" data-project-index="16" data-category="ferramentas" data-techs="python|algoritmos|backtracking" data-search="passeio do cavalo implementação em python do clássico problema do passeio do cavalo, que percorre todas as casas de um tabuleiro de xadrez 8×8 sem repetição. python algoritmos backtracking">
+          <img src="https://github.com/DanielDPereira/PasseioDoCavalo/blob/main/Passeio%20do%20Cavalo%20GIF.gif?raw=true" alt="Thumbnail do projeto Passeio do Cavalo" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta">Algoritmos • 2024</p>
+            <h3>Passeio do Cavalo</h3>
+            <p>Implementação em Python do clássico problema do Passeio do Cavalo, que percorre todas as casas de um tabuleiro de xadrez 8×8 sem repetição.</p>
+          <div class="chip-list">
+            <span class="chip">Python</span>
+            <span class="chip">Algoritmos</span>
+            <span class="chip">Backtracking</span>
+          </div>
+          </div>
+          <button class="btn btn-ghost project-open" data-project-index="16">Ver detalhes</button>
+        </article>
+        <article class="project-card" data-project-index="17" data-category="web" data-techs="html|css|javascript|scrum" data-search="site de vagas btg pactual portal de vagas de emprego desenvolvido em equipe durante o bootcamp da inteli, com foco em experiência de navegação e organização ágil por sprints. html css javascript scrum">
+          <img src="./assets/imagens/ThumbProjetos/bootcamp-btg/ProjetoBTG.png" alt="Thumbnail do projeto Site de Vagas BTG Pactual" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta">Bootcamp • 2023</p>
+            <h3>Site de Vagas BTG Pactual</h3>
+            <p>Portal de vagas de emprego desenvolvido em equipe durante o Bootcamp da Inteli, com foco em experiência de navegação e organização ágil por sprints.</p>
+          <div class="chip-list">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+          </div>
+          </div>
+          <button class="btn btn-ghost project-open" data-project-index="17">Ver detalhes</button>
+        </article>
+        <article class="project-card" data-project-index="18" data-category="web" data-techs="html|css|javascript" data-search="portfólio pessoal site de portfólio desenvolvido do zero com html, css e javascript para apresentar minha trajetória, habilidades técnicas e projetos de forma profissional. html css javascript">
+          <img src="./assets/imagens/ThumbProjetos/portfolio-pessoal/PortfólioPrint.png" alt="Thumbnail do projeto Portfólio Pessoal" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta">Portfólio • 2025</p>
+            <h3>Portfólio Pessoal</h3>
+            <p>Site de portfólio desenvolvido do zero com HTML, CSS e JavaScript para apresentar minha trajetória, habilidades técnicas e projetos de forma profissional.</p>
+          <div class="chip-list">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+          </div>
+          </div>
+          <button class="btn btn-ghost project-open" data-project-index="18">Ver detalhes</button>
+        </article>
+      </div>
+        <div id="fatec-block" class="fatec-block">
+          <div class="fatec-head">
+            <p class="eyebrow">Fatec São José dos Campos</p>
+            <h3>Projetos Integradores (API) e acadêmicos</h3>
+            <p class="muted">Projetos desenvolvidos em equipe com clientes reais, metodologia Scrum e entregas por sprint, do 1º ao 4º semestre de ADS.</p>
+          </div>
+          <div id="fatec-grid" class="projects-grid">
+        <article class="project-card" data-project-index="19" data-category="fatec" data-techs="react|node.js|python|postgresql|pgvector|ollama|scrum" data-search="sinapse — base de requisitos e conhecimento (api 4º sem.) plataforma para organizar requisitos de software em backlog hierárquico (épico, feature, pbi), com base de conhecimento e ia local. projeto integrador com a pro4tech. react node.js python postgresql pgvector ollama scrum">
+          <img src="./assets/imagens/ThumbProjetos/api-4-semestre/backlog-tree.jpg" alt="Thumbnail do projeto Sinapse — Base de Requisitos e Conhecimento (API 4º Sem.)" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta">Projeto Acadêmico • 2026</p>
+            <h3>Sinapse — Base de Requisitos e Conhecimento (API 4º Sem.)</h3>
+            <p>Plataforma para organizar requisitos de software em backlog hierárquico (épico, feature, PBI), com base de conhecimento e IA local. Projeto Integrador com a PRO4TECH.</p>
+          <div class="chip-list">
+            <span class="chip">React</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">Python</span>
+          </div>
+          </div>
+          <button class="btn btn-ghost project-open" data-project-index="19">Ver detalhes</button>
+        </article>
+        <article class="project-card" data-project-index="20" data-category="fatec" data-techs="react|nestjs|fastapi|python|groq|scrum" data-search="mapa de oportunidade para crédito inclusivo (api 3º sem.) plataforma de análise de crédito com dados públicos do banco central: mapa do brasil por score de oportunidade, simulação monte carlo e assistente de ia. projeto integrador com a dm. react nestjs fastapi python groq scrum">
+          <img src="./assets/imagens/ThumbProjetos/api-3-semestre/dashboard.jpg" alt="Thumbnail do projeto Mapa de Oportunidade para Crédito Inclusivo (API 3º Sem.)" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta">Projeto Acadêmico • 2026</p>
+            <h3>Mapa de Oportunidade para Crédito Inclusivo (API 3º Sem.)</h3>
+            <p>Plataforma de análise de crédito com dados públicos do Banco Central: mapa do Brasil por score de oportunidade, simulação Monte Carlo e assistente de IA. Projeto Integrador com a DM.</p>
+          <div class="chip-list">
+            <span class="chip">React</span>
+            <span class="chip">NestJS</span>
+            <span class="chip">FastAPI</span>
+          </div>
+          </div>
+          <button class="btn btn-ghost project-open" data-project-index="20">Ver detalhes</button>
+        </article>
+        <article class="project-card" data-project-index="21" data-category="fatec" data-techs="java|javafx|mysql|scrum" data-search="pdi — plano de desenvolvimento individual (api 2º sem.) aplicação java desktop com banco de dados para centralizar a gestão de pdis do rh, substituindo planilhas avulsas. projeto integrador com a empresa youtan. java javafx mysql scrum">
           <img src="./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg" alt="Thumbnail do projeto PDI — Plano de Desenvolvimento Individual (API 2º Sem.)" loading="lazy">
           <div class="project-body">
             <p class="project-meta">Projeto Acadêmico • 2025</p>
@@ -690,9 +699,9 @@
             <span class="chip">MySQL</span>
           </div>
           </div>
-          <button class="btn btn-ghost project-open" data-project-index="23">Ver detalhes</button>
+          <button class="btn btn-ghost project-open" data-project-index="21">Ver detalhes</button>
         </article>
-        <article class="project-card" data-project-index="24">
+        <article class="project-card" data-project-index="22" data-category="fatec" data-techs="python|flask|html|css|javascript|scrum" data-search="sistema de gestão de atestados e avaliação scrum plataforma web completa para gerenciamento de atestados médicos e avaliação de equipes scrum, desenvolvida como projeto integrador (api) no 1º semestre de ads na fatec. python flask html css javascript scrum">
           <img src="./assets/imagens/ThumbProjetos/api-1-semestre/API1Semestre.png" alt="Thumbnail do projeto Sistema de gestão de atestados e avaliação Scrum" loading="lazy">
           <div class="project-body">
             <p class="project-meta">Projeto Acadêmico • 2025</p>
@@ -704,9 +713,38 @@
             <span class="chip">HTML</span>
           </div>
           </div>
+          <button class="btn btn-ghost project-open" data-project-index="22">Ver detalhes</button>
+        </article>
+        <article class="project-card" data-project-index="23" data-category="fatec" data-techs="react|typescript|node.js|express|prisma|mysql|jwt|docker|tailwind css" data-search="aerocode — gestão industrial de aeronaves (av3 fullstack) sistema fullstack de gestão da produção aeronáutica (aeronaves, peças, etapas, testes e relatórios), com api rest autenticada, controle de acesso por perfil e interface react. evoluiu em 3 versões: av1 (cli), av2 (front-end) e av3 (fullstack completo). react typescript node.js express prisma mysql jwt docker tailwind css">
+          <img src="./assets/imagens/ThumbProjetos/aerocode/av3-dashboard.jpg" alt="Thumbnail do projeto Aerocode — Gestão Industrial de Aeronaves (AV3 Fullstack)" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta">Projeto Acadêmico • 2026</p>
+            <h3>Aerocode — Gestão Industrial de Aeronaves (AV3 Fullstack)</h3>
+            <p>Sistema fullstack de gestão da produção aeronáutica (aeronaves, peças, etapas, testes e relatórios), com API REST autenticada, controle de acesso por perfil e interface React. Evoluiu em 3 versões: AV1 (CLI), AV2 (front-end) e AV3 (fullstack completo).</p>
+          <div class="chip-list">
+            <span class="chip">React</span>
+            <span class="chip">TypeScript</span>
+            <span class="chip">Node.js</span>
+          </div>
+          </div>
+          <button class="btn btn-ghost project-open" data-project-index="23">Ver detalhes</button>
+        </article>
+        <article class="project-card" data-project-index="24" data-category="fatec" data-techs="java|javafx|mysql|poo|bcrypt" data-search="gerenciador de usuários javafx &amp;amp; mysql sistema desktop em java com javafx e mysql para administração de usuários, aplicando poo, padrão dao e criptografia bcrypt. java javafx mysql poo bcrypt">
+          <img src="./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg" alt="Thumbnail do projeto Gerenciador de Usuários JavaFX &amp; MySQL" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta">Projeto Acadêmico • 2026</p>
+            <h3>Gerenciador de Usuários JavaFX &amp; MySQL</h3>
+            <p>Sistema desktop em Java com JavaFX e MySQL para administração de usuários, aplicando POO, padrão DAO e criptografia BCrypt.</p>
+          <div class="chip-list">
+            <span class="chip">Java</span>
+            <span class="chip">JavaFX</span>
+            <span class="chip">MySQL</span>
+          </div>
+          </div>
           <button class="btn btn-ghost project-open" data-project-index="24">Ver detalhes</button>
         </article>
       </div>
+        </div>
       </div>
     </section>
 
