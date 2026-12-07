@@ -778,9 +778,13 @@
             "category": "Projeto Acadêmico",
             "year": "2026",
             "status": "Concluído",
-            "thumbnail": "./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg",
+            "thumbnail": "./assets/imagens/ThumbProjetos/crud-users-javafx/gestao-usuarios.jpg",
             "images": [
-                "./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg"
+                "./assets/imagens/ThumbProjetos/crud-users-javafx/login.jpg",
+                "./assets/imagens/ThumbProjetos/crud-users-javafx/gestao-usuarios.jpg",
+                "./assets/imagens/ThumbProjetos/crud-users-javafx/cadastro-usuario.jpg",
+                "./assets/imagens/ThumbProjetos/crud-users-javafx/auditoria.jpg",
+                "./assets/imagens/ThumbProjetos/crud-users-javafx/painel-usuario.jpg"
             ],
             "technologies": [
                 "Java",
@@ -1008,8 +1012,15 @@
             "category": "Projeto Acadêmico",
             "year": "2025",
             "status": "Concluído",
-            "thumbnail": "./assets/imagens/ThumbProjetos/crud-users-javafx/cover.svg",
-            "images": [],
+            "thumbnail": "./assets/imagens/ThumbProjetos/api-2-semestre/dashboard.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/api-2-semestre/login.jpg",
+                "./assets/imagens/ThumbProjetos/api-2-semestre/dashboard.jpg",
+                "./assets/imagens/ThumbProjetos/api-2-semestre/pdis.jpg",
+                "./assets/imagens/ThumbProjetos/api-2-semestre/objetivos.jpg",
+                "./assets/imagens/ThumbProjetos/api-2-semestre/usuarios.jpg",
+                "./assets/imagens/ThumbProjetos/api-2-semestre/perfil.jpg"
+            ],
             "technologies": [
                 "Java",
                 "JavaFX",
