@@ -40,7 +40,7 @@
         ],
         "stats": [
             {
-                "value": "16+",
+                "value": "18+",
                 "label": "Tecnologias"
             },
             {
@@ -251,9 +251,15 @@
             "category": "Front-end"
         },
         {
-            "name": "HTML5 / CSS3",
+            "name": "HTML5",
             "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
-            "alt": "HTML5 e CSS3",
+            "alt": "HTML5",
+            "category": "Front-end"
+        },
+        {
+            "name": "CSS3",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
+            "alt": "CSS3",
             "category": "Front-end"
         },
         {
@@ -281,10 +287,16 @@
             "category": "Dados"
         },
         {
-            "name": "SQL / MySQL",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
-            "alt": "SQL e MySQL",
-            "category": "Banco de Dados"
+            "name": "Banco de Dados",
+            "icon": "./assets/Icons/database.svg",
+            "alt": "Banco de dados relacional",
+            "category": "Relacional (SQL)"
+        },
+        {
+            "name": "NoSQL e Vetorial",
+            "icon": "./assets/Icons/nosql.svg",
+            "alt": "Banco de dados não relacional",
+            "category": "Não relacional"
         },
         {
             "name": "LangChain",
