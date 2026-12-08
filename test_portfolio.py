@@ -15,8 +15,11 @@ from build import (
     render_about,
     render_certificates,
     render_education,
+    render_featured_certificate,
     render_experiences,
     render_projects,
+    FILTER_CATEGORY_LABELS,
+    render_project_filters,
     render_skills,
     run_build,
     update_head_seo,
@@ -32,6 +35,12 @@ class TestValidator(unittest.TestCase):
     def test_valid_portfolio_data(self):
         errors = validate_portfolio_data(self.valid_data)
         self.assertEqual(errors, [], "O JSON válido do portfólio não deve retornar nenhum erro.")
+
+    def test_featured_certificate_incomplete(self):
+        bad = dict(self.valid_data)
+        bad["featuredCertificate"] = {"title": "X"}
+        errors = validate_portfolio_data(bad)
+        self.assertTrue(any("featuredCertificate" in e for e in errors))
 
     def test_missing_section(self):
         invalid_data = dict(self.valid_data)
@@ -62,6 +71,20 @@ class TestBuildHTMLGenerators(unittest.TestCase):
     def setUp(self):
         with open("portfolio-data.json", "r", encoding="utf-8") as f:
             self.data = json.load(f)
+
+    def test_featured_certificate(self):
+        cert = self.data["featuredCertificate"]
+        html_out = render_featured_certificate(cert)
+        self.assertIn("CTFL", html_out)
+        self.assertIn("14/09/2026", html_out)
+        self.assertIn(html.escape(cert["credentialId"]), html_out)
+        self.assertIn(html.escape(cert["url"]), html_out)
+        self.assertEqual(render_featured_certificate({}), "")
+
+    def test_json_ld_has_credential(self):
+        ld = json.loads(build_json_ld(self.data["profile"], self.data["featuredCertificate"]))
+        self.assertEqual(ld["hasCredential"][0]["name"], self.data["featuredCertificate"]["title"])
+        self.assertNotIn("hasCredential", json.loads(build_json_ld(self.data["profile"])))
 
     def test_render_about(self):
         html_out = render_about(self.data["about"])
@@ -104,6 +127,26 @@ class TestBuildHTMLGenerators(unittest.TestCase):
         for item in self.data["certificates"]:
             self.assertIn(html.escape(item["title"]), html_out)
 
+    def test_og_image_exists_and_is_referenced(self):
+        root = Path(__file__).parent
+        self.assertTrue((root / "assets" / "imagens" / "og-image.jpg").is_file())
+        index = (root / "index.html").read_text(encoding="utf-8")
+        self.assertIn('og:image" content="https://danieldpereira.github.io/assets/imagens/og-image.jpg"', index)
+        self.assertIn('og:image:width" content="1200"', index)
+
+    def test_project_filters(self):
+        html_out = render_project_filters(self.data["projects"])
+        self.assertIn('data-filter-category="all"', html_out)
+        self.assertIn('id="project-tech-filter"', html_out)
+        cards = render_projects(self.data["projects"], "main") + render_projects(self.data["projects"], "fatec")
+        for item in self.data["projects"]:
+            self.assertTrue(item.get("filterCategories"), item["title"])
+            self.assertTrue(set(item["filterCategories"]) <= set(FILTER_CATEGORY_LABELS), item["title"])
+        self.assertEqual(cards.count('<article class="project-card"'), len(self.data["projects"]))
+        self.assertIn("API 4º Sem.", render_projects(self.data["projects"], "fatec"))
+        self.assertNotIn("Aerocode", render_projects(self.data["projects"], "fatec"))
+        self.assertIn("Aerocode", render_projects(self.data["projects"], "main"))
+
     def test_chronological_descending_order(self):
         """Verifica se experiências, formação, projetos e certificados seguem ordem decrescente (mais recente primeiro)."""
         # Experiências: Atual/Nov 2025 antes de Abr 2025
@@ -114,11 +157,11 @@ class TestBuildHTMLGenerators(unittest.TestCase):
         self.assertIn("Fatec", self.data["education"][0].get("institution", ""))
         self.assertIn("OBMEP", self.data["education"][-1].get("institution", ""))
 
-        # Projetos: 2026 no topo (Brasil na Copa AI) e 2023 na base (API 1º Semestre)
-        self.assertEqual(self.data["projects"][0]["year"], "2026")
-        self.assertEqual(self.data["projects"][-1]["year"], "2023")
-        self.assertEqual(self.data["projects"][0]["title"], "Brasil na Copa AI (RAG Chatbot)")
-        self.assertEqual(self.data["projects"][-1]["title"], "Sistema de gestão de atestados e avaliação Scrum")
+        # Projetos: ordenados por relevância/tema (destaques primeiro); projetos Fatec agrupados no final
+        self.assertEqual(self.data["projects"][0]["title"], "BacklogForge (Backlog com IA)")
+        groups = [p.get("group") == "fatec" for p in self.data["projects"]]
+        first = groups.index(True)
+        self.assertTrue(all(groups[first:]) and not any(groups[:first]))
 
         # Certificados: 2022 no final
         self.assertIn("SENAI", self.data["certificates"][-1].get("title", ""))

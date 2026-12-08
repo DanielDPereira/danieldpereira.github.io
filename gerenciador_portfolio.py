@@ -277,7 +277,7 @@ TEMPLATES = {
     "experiences": {"title": "", "company": "", "companyUrl": "", "type": "", "period": "", "location": "", "description": "", "achievements": [], "technologies": []},
     "certificates": {"title": "", "url": ""},
     "skills": {"name": "", "icon": "", "alt": "", "category": ""},
-    "projects": {"title": "", "description": "", "longDescription": "", "category": "", "year": "", "status": "", "thumbnail": "", "images": [], "technologies": [], "links": []}
+    "projects": {"title": "", "description": "", "longDescription": "", "category": "", "filterCategories": [], "year": "", "status": "", "thumbnail": "", "images": [], "technologies": [], "links": []}
 }
 
 # Cores da Paleta Moderna

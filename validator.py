@@ -163,6 +163,9 @@ def validate_portfolio_data(data: Dict[str, Any]) -> List[str]:
                     errors.append(f"ERRO: projects[{idx}].{f} está vazio.")
             if not isinstance(item.get("technologies"), list) or not item.get("technologies"):
                 errors.append(f"ERRO: projects[{idx}].technologies deve ser uma lista não vazia.")
+            cats = item.get("filterCategories")
+            if cats is not None and (not isinstance(cats, list) or not cats or not all(isinstance(c, str) and c for c in cats)):
+                errors.append(f"ERRO: projects[{idx}].filterCategories deve ser uma lista não vazia de textos.")
 
     # 8. Validação da seção 'certificates'
     certificates = data.get("certificates", [])
@@ -176,6 +179,16 @@ def validate_portfolio_data(data: Dict[str, Any]) -> List[str]:
             for f in ["title", "url"]:
                 if not item.get(f):
                     errors.append(f"ERRO: certificates[{idx}].{f} está vazio.")
+
+    # 9. Validação opcional da 'featuredCertificate' (certificação em destaque)
+    featured = data.get("featuredCertificate")
+    if featured is not None:
+        if not isinstance(featured, dict):
+            errors.append("ERRO: 'featuredCertificate' deve ser um objeto.")
+        else:
+            for f in ["title", "issuer", "date", "url"]:
+                if not featured.get(f):
+                    errors.append(f"ERRO: featuredCertificate.{f} está vazio.")
 
     return errors
 

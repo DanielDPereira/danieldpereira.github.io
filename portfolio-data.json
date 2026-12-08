@@ -40,11 +40,11 @@
         ],
         "stats": [
             {
-                "value": "12+",
+                "value": "18+",
                 "label": "Tecnologias"
             },
             {
-                "value": "18+",
+                "value": "25+",
                 "label": "Projetos"
             },
             {
@@ -66,6 +66,7 @@
             "Minha motivação está em unir desenvolvimento backend, dados e IA para criar produtos úteis, com boa experiência para quem usa e base sólida para quem mantém."
         ],
         "highlights": [
+            "Certificado ISTQB® CTFL (Foundation Level) em teste de software",
             "Foco em Python e n8n para automação e integração inteligente",
             "Interesse forte em IA, pipelines, ETL e análises orientadas por dados",
             "Perfil jovem, curioso e orientado à evolução contínua"
@@ -151,7 +152,7 @@
         },
         {
             "title": "INTRODUÇÃO À PROGRAMAÇÃO ORIENTADA A OBJETOS (POO) - Fundação Bradesco",
-            "url": "#"
+            "url": "https://drive.google.com/file/d/1bQUwqfh3x41unKc6fYVreO7CMNysGPT1/view"
         },
         {
             "title": "Modelagem de Dados - Fundação Bradesco",
@@ -226,52 +227,88 @@
             "category": "Linguagem"
         },
         {
-            "name": "Flask",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg",
-            "alt": "Flask",
-            "category": "Backend"
+            "name": "Java",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
+            "alt": "Java",
+            "category": "Linguagem"
+        },
+        {
+            "name": "TypeScript",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+            "alt": "TypeScript",
+            "category": "Linguagem"
         },
         {
             "name": "JavaScript",
             "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
             "alt": "JavaScript",
-            "category": "Frontend"
+            "category": "Linguagem"
         },
         {
-            "name": "MySQL",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
-            "alt": "MySQL",
-            "category": "Banco de Dados"
+            "name": "React",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+            "alt": "React",
+            "category": "Front-end"
         },
         {
             "name": "HTML5",
             "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
             "alt": "HTML5",
-            "category": "Frontend"
+            "category": "Front-end"
         },
         {
             "name": "CSS3",
             "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
             "alt": "CSS3",
-            "category": "Frontend"
+            "category": "Front-end"
         },
         {
-            "name": "Git",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
-            "alt": "Git",
-            "category": "Versionamento"
+            "name": "FastAPI",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg",
+            "alt": "FastAPI",
+            "category": "Back-end"
         },
         {
-            "name": "Github",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
-            "alt": "Github",
-            "category": "Versionamento"
+            "name": "Spring Boot",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg",
+            "alt": "Spring Boot",
+            "category": "Back-end"
         },
         {
-            "name": "Docker",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg",
-            "alt": "Docker",
-            "category": "Infraestrutura"
+            "name": "Node.js",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+            "alt": "Node.js",
+            "category": "Back-end"
+        },
+        {
+            "name": "Pandas",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg",
+            "alt": "Pandas",
+            "category": "Dados"
+        },
+        {
+            "name": "Banco de Dados",
+            "icon": "./assets/Icons/database.svg",
+            "alt": "Banco de dados relacional",
+            "category": "Relacional (SQL)"
+        },
+        {
+            "name": "NoSQL e Vetorial",
+            "icon": "./assets/Icons/nosql.svg",
+            "alt": "Banco de dados não relacional",
+            "category": "Não relacional"
+        },
+        {
+            "name": "LangChain",
+            "icon": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/langchain.svg",
+            "alt": "LangChain",
+            "category": "IA"
+        },
+        {
+            "name": "Ollama",
+            "icon": "./assets/Icons/ollama.png",
+            "alt": "Ollama",
+            "category": "IA"
         },
         {
             "name": "n8n",
@@ -280,30 +317,116 @@
             "category": "Automação"
         },
         {
-            "name": "Ollama",
-            "icon": "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/ollama.png",
-            "alt": "Ollama",
-            "category": "IA"
+            "name": "Docker",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg",
+            "alt": "Docker",
+            "category": "Infraestrutura"
         },
         {
-            "name": "OpenAI",
-            "icon": "https://cdn.oaistatic.com/assets/favicon-miwirzcw.ico",
-            "alt": "OpenAI",
-            "category": "IA"
-        },
-        {
-            "name": "Arduino",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg",
-            "alt": "Arduino",
-            "category": "Hardware"
+            "name": "Git & GitHub",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+            "alt": "Git e GitHub",
+            "category": "Versionamento"
         }
     ],
     "projects": [
+        {
+            "title": "BacklogForge (Backlog com IA)",
+            "description": "Plataforma web que gera Product Backlogs estruturados (épicos, histórias, tarefas e sprints) a partir de documentação em PDF usando Spring AI e Gemini.",
+            "longDescription": "Aplicação em Java 21 com Spring Boot e Spring AI que transforma documentação de projetos (PDFs vetoriais ou escaneados) em backlog pronto para execução, com épicos, histórias de usuário, critérios de aceitação, estimativas em Fibonacci e distribuição em sprints. Combina extração de texto com Apache PDFBox, OCR multimodal com IA, edição inline e exportação em PDF, Markdown e CSV.",
+            "category": "IA e Automação",
+            "filterCategories": [
+                "IA",
+                "Web"
+            ],
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/backlogforge/formulario.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/backlogforge/formulario.jpg",
+                "./assets/imagens/ThumbProjetos/backlogforge/backlog-gerado.jpg"
+            ],
+            "technologies": [
+                "Java",
+                "Spring Boot",
+                "Spring AI",
+                "Gemini"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/BacklogForge"
+                }
+            ]
+        },
+        {
+            "title": "RepoAnalyzer",
+            "description": "Ferramenta local que analisa repositórios GitHub com análise estática e um LLM executado no Ollama, gerando um relatório técnico em Markdown.",
+            "longDescription": "Importa repositórios públicos com clone raso, faz inventário de arquivos e detecção de linguagens, extrai funções, classes e imports com o módulo ast do Python e usa um LLM local (Ollama) para analisar o código por blocos. Consolida os resultados em uma síntese do projeto e em um relatório Markdown, com progresso em tempo real e ETA, tudo sem API externa de IA.",
+            "category": "IA e NLP",
+            "filterCategories": [
+                "IA",
+                "Ferramentas"
+            ],
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/repoanalyzer/analise-em-andamento.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/repoanalyzer/analise-em-andamento.jpg"
+            ],
+            "technologies": [
+                "Python",
+                "FastAPI",
+                "Ollama",
+                "AST"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/RepoAnalyzer"
+                }
+            ]
+        },
+        {
+            "title": "Local LLM Bench",
+            "description": "Dashboard local para comparar modelos Ollama por TTFT, tokens/s, tempo total e consumo de CPU, RAM e GPU.",
+            "longDescription": "Aplicação com backend em FastAPI e frontend em HTML, CSS e JavaScript com Chart.js que executa o mesmo prompt em diferentes modelos locais e compara velocidade e consumo aproximado de hardware, medindo TTFT, throughput de geração, tempo de carregamento, CPU, RAM e GPU/VRAM (NVIDIA, quando disponível).",
+            "category": "IA e NLP",
+            "filterCategories": [
+                "IA",
+                "Dados",
+                "Ferramentas"
+            ],
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/local-llm-bench/comparativo.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/local-llm-bench/configuracao.jpg",
+                "./assets/imagens/ThumbProjetos/local-llm-bench/comparativo.jpg",
+                "./assets/imagens/ThumbProjetos/local-llm-bench/graficos.jpg"
+            ],
+            "technologies": [
+                "Python",
+                "FastAPI",
+                "Ollama",
+                "Chart.js"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/local-llm-bench"
+                }
+            ]
+        },
         {
             "title": "Brasil na Copa AI (RAG Chatbot)",
             "description": "Chatbot com IA e RAG (Retrieval-Augmented Generation) para responder sobre o histórico e estatísticas da seleção brasileira em Copas do Mundo.",
             "longDescription": "Aplicação desenvolvida em Python que utiliza a arquitetura RAG (Retrieval-Augmented Generation) com LangChain e a API do Google Gemini para realizar consultas semânticas e estatísticas sobre a trajetória da Seleção Brasileira de Futebol em Copas do Mundo.",
             "category": "IA e NLP",
+            "filterCategories": [
+                "IA",
+                "Dados"
+            ],
             "year": "2026",
             "status": "Concluído",
             "thumbnail": "./assets/imagens/ThumbProjetos/brasil-na-copa-ai/Captura de Tela (152).png",
@@ -333,10 +456,79 @@
             ]
         },
         {
+            "title": "DecapeParam",
+            "description": "Aplicação web offline que gera o arquivo de parâmetros de decape para o CLP da máquina SA01, com receitas, histórico de troca de faca e cadastro de Part Numbers.",
+            "longDescription": "Substitui uma planilha Excel com macro e o transporte por pen drive: o operador ajusta receitas, registra trocas de faca, confere o que mudou desde o último arquivo e gera o TXT no formato esperado pelo CLP, direto no computador da máquina. Feita com JavaScript puro, IndexedDB e testes em Node.js, sem frameworks, sem internet e com backup e restauração dos dados.",
+            "category": "Automação Industrial",
+            "filterCategories": [
+                "Automação",
+                "Web"
+            ],
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/decapeparam/receitas.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/decapeparam/receitas.jpg",
+                "./assets/imagens/ThumbProjetos/decapeparam/gerar-txt.jpg",
+                "./assets/imagens/ThumbProjetos/decapeparam/part-numbers.jpg"
+            ],
+            "technologies": [
+                "JavaScript",
+                "IndexedDB",
+                "HTML5",
+                "CSS3",
+                "CLP"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/DecapeParam"
+                }
+            ]
+        },
+        {
+            "title": "n8n-local-sync (PyPI Package)",
+            "description": "CLI em Python, publicada no PyPI, para versionar, validar e sincronizar workflows do n8n com Git.",
+            "longDescription": "Ferramenta de linha de comando que trata workflows do n8n como código: sincroniza em ambos os sentidos pela API REST oficial, detecta estados LOCAL_MODIFIED, REMOTE_MODIFIED e CONFLICT, valida a estrutura e procura segredos hardcoded, normaliza metadados para diffs limpos no Git e oferece modo dry-run, filtro por tags e uso em pipelines de CI/CD.",
+            "category": "Ferramenta & Biblioteca",
+            "filterCategories": [
+                "Automação",
+                "Ferramentas"
+            ],
+            "year": "2026",
+            "status": "Publicado no PyPI",
+            "thumbnail": "./assets/imagens/ThumbProjetos/n8n-local-sync/comandos.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/n8n-local-sync/comandos.jpg",
+                "./assets/imagens/ThumbProjetos/n8n-local-sync/init-validate.jpg"
+            ],
+            "technologies": [
+                "Python",
+                "n8n",
+                "Git",
+                "CI/CD",
+                "CLI"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/n8n-local-sync"
+                },
+                {
+                    "label": "PyPI Package",
+                    "url": "https://pypi.org/project/n8n-local-sync/"
+                }
+            ]
+        },
+        {
             "title": "ipynbCleaner (PyPI Package)",
             "description": "Ferramenta e pacote Python publicado no PyPI para limpeza e otimização de arquivos Jupyter Notebook (.ipynb) para compartilhamento eficiente com LLMs.",
             "longDescription": "Biblioteca Python desenvolvida e publicada no PyPI (ipynbcleaner) que otimiza arquivos Jupyter Notebook (.ipynb) removendo metadados e saídas volumosas, preservando a estrutura de código e documentação para integração econômica com modelos de linguagem e agentes de IA.",
             "category": "Ferramenta & Biblioteca",
+            "filterCategories": [
+                "Ferramentas",
+                "IA"
+            ],
             "year": "2026",
             "status": "Publicado no PyPI",
             "thumbnail": "./assets/imagens/ThumbProjetos/ipynbCleaner/1.png",
@@ -364,36 +556,22 @@
             ]
         },
         {
-            "title": "Aerocode — Gestão de Aeronaves",
-            "description": "Sistema em linha de comando (CLI) em TypeScript para controle de produção de aeronaves, com princípios avançados de POO.",
-            "longDescription": "Aplicação desenvolvida em TypeScript para gerenciamento de processos e peças na produção aeronáutica (Aerocode). Projeto acadêmico de POO da Fatec SJC aplicando conceitos de encapsulamento, herança, polimorfismo e design patterns.",
-            "category": "Projeto Acadêmico",
-            "year": "2026",
-            "status": "Concluído",
-            "thumbnail": ".",
-            "images": [],
-            "technologies": [
-                "TypeScript",
-                "POO",
-                "Node.js",
-                "CLI"
-            ],
-            "links": [
-                {
-                    "label": "Repositório",
-                    "url": "https://github.com/DanielDPereira/AV1"
-                }
-            ]
-        },
-        {
             "title": "PDF OCR Reader",
             "description": "Sistema de extração e reconhecimento óptico de caracteres (OCR) em arquivos PDF digitalizados utilizando Tesseract e Python.",
             "longDescription": "Pipeline de engenharia de dados em Python voltado para OCR (Optical Character Recognition). Processa documentos digitalizados em PDF, aplica algoritmos de tratamento de imagem e extrai textos não estruturados utilizando Tesseract OCR.",
             "category": "Engenharia de Dados",
+            "filterCategories": [
+                "Dados",
+                "Automação",
+                "Ferramentas"
+            ],
             "year": "2026",
             "status": "Concluído",
-            "thumbnail": ".",
-            "images": [],
+            "thumbnail": "./assets/imagens/ThumbProjetos/pdf-ocr-reader/resposta.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/pdf-ocr-reader/swagger.jpg",
+                "./assets/imagens/ThumbProjetos/pdf-ocr-reader/resposta.jpg"
+            ],
             "technologies": [
                 "Python",
                 "Tesseract OCR",
@@ -408,25 +586,35 @@
             ]
         },
         {
-            "title": "Gerenciador de Usuários JavaFX & MySQL",
-            "description": "Sistema desktop em Java com JavaFX e MySQL para administração de usuários, aplicando POO, padrão DAO e criptografia BCrypt.",
-            "longDescription": "Aplicação desktop robusta desenvolvida em Java como estudo de Programação Orientada a Objetos (POO). Implementa padrão CRUD completo, arquitetura em camadas (DAO), interface gráfica moderna em JavaFX e armazenamento seguro de credenciais com BCrypt e banco MySQL.",
-            "category": "Projeto Acadêmico",
-            "year": "2026",
+            "title": "Monitor de Juro Real (ETL Financeiro)",
+            "description": "Pipeline ETL em Python que coleta dados do Banco Central do Brasil, calcula o juro real da renda fixa e gera visualizações históricas para análise financeira.",
+            "longDescription": "Projeto de engenharia de dados que implementa as três etapas de um pipeline ETL: extração de indicadores financeiros via API pública do Banco Central (SELIC e IPCA), transformação e cálculo do juro real com Pandas, e carregamento dos resultados em visualizações interativas. O projeto demonstra domínio de coleta de dados de APIs REST, tratamento de séries temporais e apresentação de informações financeiras baseadas em dados públicos.",
+            "category": "Engenharia de Dados",
+            "filterCategories": [
+                "Dados",
+                "Automação"
+            ],
+            "year": "2025",
             "status": "Concluído",
-            "thumbnail": ".",
-            "images": [],
+            "thumbnail": "./assets/imagens/ThumbProjetos/etl-juro-real/ETL Juro Real.png",
+            "images": [
+                "./assets/imagens/ThumbProjetos/etl-juro-real/ETL Juro Real.png"
+            ],
             "technologies": [
-                "Java",
-                "JavaFX",
-                "MySQL",
-                "POO",
-                "BCrypt"
+                "Python",
+                "ETL",
+                "API Banco Central",
+                "Pandas",
+                "Data Visualization"
             ],
             "links": [
                 {
                     "label": "Repositório",
-                    "url": "https://github.com/DanielDPereira/CRUD-users-JavaFX"
+                    "url": "https://github.com/DanielDPereira/etl-juro-real-brasil"
+                },
+                {
+                    "label": "Post LinkedIn",
+                    "url": "https://www.linkedin.com/posts/daniel-dias-pereira-40219425b_python-datascience-financas-activity-7419545810574655488-BpFf?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAD_rskIBOR5Xc7stS6r5cqLhjkPNOO6Tqjo"
                 }
             ]
         },
@@ -435,10 +623,18 @@
             "description": "Gerenciador de carteiras de Fundos de Investimento Imobiliário (FIIs) com análise de dividendos, cotações e métricas da B3 via yfinance.",
             "longDescription": "Aplicação em Python direcionada ao mercado financeiro para acompanhamento e gestão de carteiras de FIIs negociados na B3. Coleta cotações em tempo real via yfinance, calcula indicadores de rentabilidade e projeta rendimentos com dashboards visuais.",
             "category": "Finanças e Dados",
+            "filterCategories": [
+                "Dados",
+                "Web"
+            ],
             "year": "2026",
             "status": "Concluído",
-            "thumbnail": ".",
-            "images": [],
+            "thumbnail": "./assets/imagens/ThumbProjetos/fii-monitor/posicao.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/fii-monitor/posicao.jpg",
+                "./assets/imagens/ThumbProjetos/fii-monitor/historico.jpg",
+                "./assets/imagens/ThumbProjetos/fii-monitor/ativos.jpg"
+            ],
             "technologies": [
                 "Python",
                 "yfinance",
@@ -458,6 +654,10 @@
             "description": "Plataforma em Python para estruturação e análise de balanço patrimonial com relatórios dinâmicos e indicadores econômicos.",
             "longDescription": "Sistema de gestão financeira pessoal e empresarial que automatiza a organização de ativos, passivos e patrimônio líquido. Apresenta cálculo dinâmico de liquidez, estrutura de capital e indicadores financeiros amigáveis.",
             "category": "Finanças e Dados",
+            "filterCategories": [
+                "Dados",
+                "Web"
+            ],
             "year": "2026",
             "status": "Concluído",
             "thumbnail": "./assets/imagens/ThumbProjetos/balancify/Captura de Tela (137).png",
@@ -482,10 +682,126 @@
             ]
         },
         {
+            "title": "Aerocode — Gestão Industrial de Aeronaves (AV3 Fullstack)",
+            "description": "Sistema fullstack de gestão da produção aeronáutica (aeronaves, peças, etapas, testes e relatórios), com API REST autenticada, controle de acesso por perfil e interface React. Evoluiu em 3 versões: AV1 (CLI), AV2 (front-end) e AV3 (fullstack completo).",
+            "longDescription": "Projeto acadêmico de POO e desenvolvimento web da Fatec SJC que evoluiu em três entregas: AV1 — aplicação apenas em linha de comando (TypeScript/Node.js); AV2 — apenas front-end (React, com dados simulados); AV3 — versão completa e destaque do projeto: front-end React + TypeScript + Vite + Tailwind, API REST em Express com Prisma ORM e MySQL, autenticação JWT, controle de acesso por perfil (administrador, engenheiro e operador), documentação Swagger, ambiente Docker e suíte de testes. Gerencia aeronaves, inventário de peças, etapas de produção com alocação de funcionários, inspeções/testes e geração de relatórios.",
+            "category": "Projeto Acadêmico",
+            "filterCategories": [
+                "Web"
+            ],
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/aerocode/av3-dashboard.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/aerocode/av3-dashboard.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/av3-pecas.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/av3-etapas.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/av3-testes.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/frota.jpg",
+                "./assets/imagens/ThumbProjetos/aerocode/relatorio.jpg"
+            ],
+            "technologies": [
+                "React",
+                "TypeScript",
+                "Node.js",
+                "Express",
+                "Prisma",
+                "MySQL",
+                "JWT",
+                "Docker",
+                "Tailwind CSS"
+            ],
+            "links": [
+                {
+                    "label": "AV3 — Fullstack (destaque)",
+                    "url": "https://github.com/DanielDPereira/AV3"
+                },
+                {
+                    "label": "AV2 — Front-end",
+                    "url": "https://github.com/DanielDPereira/AV2"
+                },
+                {
+                    "label": "AV1 — CLI",
+                    "url": "https://github.com/DanielDPereira/AV1"
+                }
+            ]
+        },
+        {
+            "title": "PalavrometrIA",
+            "description": "Analisador web de textos com PLN que extrai estatísticas linguísticas, palavras-chave, entidades nomeadas, legibilidade e gráficos — a partir de texto colado, URL ou arquivo.",
+            "longDescription": "Aplicação fullstack em Python/Flask que aplica uma pipeline completa de Processamento de Linguagem Natural com SpaCy. Aceita múltiplas fontes de entrada (texto, URL via BeautifulSoup e arquivos .txt/.pdf/.docx via PyMuPDF) e retorna um dashboard com contagem de palavras, distribuição gramatical (POS), frequência de termos, reconhecimento de entidades (NER), índice de legibilidade Gulpease e tempo estimado de leitura. Os resultados são visualizados com Chart.js e podem ser exportados como PDF via FPDF. Suporta textos em português e inglês com detecção automática de idioma.",
+            "category": "IA e NLP",
+            "filterCategories": [
+                "IA",
+                "Web"
+            ],
+            "year": "2025",
+            "status": "Concluído",
+            "thumbnail": "https://github.com/DanielDPereira/PalavrometrIA/blob/main/PalavrometrIA%20GIF.gif?raw=true",
+            "images": [
+                "https://github.com/DanielDPereira/PalavrometrIA/blob/main/PalavrometrIA%20GIF.gif?raw=true"
+            ],
+            "technologies": [
+                "Python",
+                "Flask",
+                "SpaCy",
+                "PyMuPDF",
+                "BeautifulSoup",
+                "JavaScript",
+                "Chart.js"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/PalavrometrIA"
+                },
+                {
+                    "label": "Post LinkedIn",
+                    "url": "https://www.linkedin.com/posts/daniel-dias-pereira-40219425b_inteligaeanciaartificial-ia-pln-activity-7390191978845560832-YZrR/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAD_rskIBOR5Xc7stS6r5cqLhjkPNOO6Tqjo"
+                }
+            ]
+        },
+        {
+            "title": "JSON → TOON Converter (n8n)",
+            "description": "Workflow no n8n que converte estruturas JSON para o formato TOON, reduzindo o consumo de tokens e melhorando a qualidade de contexto em pipelines com agentes de IA.",
+            "longDescription": "Automação desenvolvida no n8n para transformar dados JSON verbosos no formato TOON (Token-Oriented Object Notation), uma representação mais compacta e eficiente para consumo por modelos de linguagem. O workflow é especialmente útil em pipelines de IA onde o contexto precisa ser denso em informação e econômico em tokens, contribuindo diretamente para a qualidade das respostas dos agentes e redução de custos de inferência.",
+            "category": "Automação e IA",
+            "filterCategories": [
+                "Automação",
+                "IA"
+            ],
+            "year": "2025",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/json-toon-converter/JSON - TOON converter n8n.png",
+            "images": [
+                "./assets/imagens/ThumbProjetos/json-toon-converter/JSON - TOON converter n8n.png"
+            ],
+            "technologies": [
+                "n8n",
+                "JSON",
+                "Automação",
+                "IA"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/n8n-json2toon-converter"
+                },
+                {
+                    "label": "Post LinkedIn",
+                    "url": "https://www.linkedin.com/posts/daniel-dias-pereira-40219425b_n8n-tecnologia-inteligenciaartificial-activity-7394390940435767296-9Ydx?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAD_rskIBOR5Xc7stS6r5cqLhjkPNOO6Tqjo"
+                }
+            ]
+        },
+        {
             "title": "Crypto Miner Pulse",
             "description": "Dashboard web interativo para monitoramento em tempo real de mineração de criptomoedas, consumindo a API local do XMRig e exibindo métricas operacionais em painéis visuais.",
             "longDescription": "Aplicação orientada a observabilidade que se conecta à API REST do minerador XMRig e apresenta métricas como hashrate, aceitações, rejeições, uso de CPU e histórico de desempenho em dashboards dinâmicos. O projeto demonstra integração com APIs locais, atualização em tempo real sem frameworks pesados e boas práticas de visualização de dados para apoio à tomada de decisão.",
             "category": "Dashboard de Dados",
+            "filterCategories": [
+                "Dados",
+                "Web"
+            ],
             "year": "2025",
             "status": "Concluído",
             "thumbnail": "./assets/imagens/ThumbProjetos/crypto-miner-pulse/CryptoMinerPulse.png",
@@ -514,90 +830,34 @@
             ]
         },
         {
-            "title": "Monitor de Juro Real (ETL Financeiro)",
-            "description": "Pipeline ETL em Python que coleta dados do Banco Central do Brasil, calcula o juro real da renda fixa e gera visualizações históricas para análise financeira.",
-            "longDescription": "Projeto de engenharia de dados que implementa as três etapas de um pipeline ETL: extração de indicadores financeiros via API pública do Banco Central (SELIC e IPCA), transformação e cálculo do juro real com Pandas, e carregamento dos resultados em visualizações interativas. O projeto demonstra domínio de coleta de dados de APIs REST, tratamento de séries temporais e apresentação de informações financeiras baseadas em dados públicos.",
-            "category": "Engenharia de Dados",
-            "year": "2025",
+            "title": "Gerenciador de Usuários JavaFX & MySQL",
+            "description": "Sistema desktop em Java com JavaFX e MySQL para administração de usuários, aplicando POO, padrão DAO e criptografia BCrypt.",
+            "longDescription": "Aplicação desktop robusta desenvolvida em Java como estudo de Programação Orientada a Objetos (POO). Implementa padrão CRUD completo, arquitetura em camadas (DAO), interface gráfica moderna em JavaFX e armazenamento seguro de credenciais com BCrypt e banco MySQL.",
+            "category": "Projeto Acadêmico",
+            "filterCategories": [
+                "Desktop"
+            ],
+            "year": "2026",
             "status": "Concluído",
-            "thumbnail": "./assets/imagens/ThumbProjetos/etl-juro-real/ETL Juro Real.png",
+            "thumbnail": "./assets/imagens/ThumbProjetos/crud-users-javafx/gestao-usuarios.jpg",
             "images": [
-                "./assets/imagens/ThumbProjetos/etl-juro-real/ETL Juro Real.png"
+                "./assets/imagens/ThumbProjetos/crud-users-javafx/login.jpg",
+                "./assets/imagens/ThumbProjetos/crud-users-javafx/gestao-usuarios.jpg",
+                "./assets/imagens/ThumbProjetos/crud-users-javafx/cadastro-usuario.jpg",
+                "./assets/imagens/ThumbProjetos/crud-users-javafx/auditoria.jpg",
+                "./assets/imagens/ThumbProjetos/crud-users-javafx/painel-usuario.jpg"
             ],
             "technologies": [
-                "Python",
-                "ETL",
-                "API Banco Central",
-                "Pandas",
-                "Data Visualization"
+                "Java",
+                "JavaFX",
+                "MySQL",
+                "POO",
+                "BCrypt"
             ],
             "links": [
                 {
                     "label": "Repositório",
-                    "url": "https://github.com/DanielDPereira/etl-juro-real-brasil"
-                },
-                {
-                    "label": "Post LinkedIn",
-                    "url": "https://www.linkedin.com/posts/daniel-dias-pereira-40219425b_python-datascience-financas-activity-7419545810574655488-BpFf?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAD_rskIBOR5Xc7stS6r5cqLhjkPNOO6Tqjo"
-                }
-            ]
-        },
-        {
-            "title": "JSON → TOON Converter (n8n)",
-            "description": "Workflow no n8n que converte estruturas JSON para o formato TOON, reduzindo o consumo de tokens e melhorando a qualidade de contexto em pipelines com agentes de IA.",
-            "longDescription": "Automação desenvolvida no n8n para transformar dados JSON verbosos no formato TOON (Text-Oriented Object Notation), uma representação mais compacta e eficiente para consumo por modelos de linguagem. O workflow é especialmente útil em pipelines de IA onde o contexto precisa ser denso em informação e econômico em tokens, contribuindo diretamente para a qualidade das respostas dos agentes e redução de custos de inferência.",
-            "category": "Automação e IA",
-            "year": "2025",
-            "status": "Concluído",
-            "thumbnail": "./assets/imagens/ThumbProjetos/json-toon-converter/JSON - TOON converter n8n.png",
-            "images": [
-                "./assets/imagens/ThumbProjetos/json-toon-converter/JSON - TOON converter n8n.png"
-            ],
-            "technologies": [
-                "n8n",
-                "JSON",
-                "Automação",
-                "IA"
-            ],
-            "links": [
-                {
-                    "label": "Repositório",
-                    "url": "https://github.com/DanielDPereira/n8n-json2toon-converter"
-                },
-                {
-                    "label": "Post LinkedIn",
-                    "url": "https://www.linkedin.com/posts/daniel-dias-pereira-40219425b_n8n-tecnologia-inteligenciaartificial-activity-7394390940435767296-9Ydx?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAD_rskIBOR5Xc7stS6r5cqLhjkPNOO6Tqjo"
-                }
-            ]
-        },
-        {
-            "title": "PalavrometrIA",
-            "description": "Analisador web de textos com PLN que extrai estatísticas linguísticas, palavras-chave, entidades nomeadas, legibilidade e gráficos — a partir de texto colado, URL ou arquivo.",
-            "longDescription": "Aplicação fullstack em Python/Flask que aplica uma pipeline completa de Processamento de Linguagem Natural com SpaCy. Aceita múltiplas fontes de entrada (texto, URL via BeautifulSoup e arquivos .txt/.pdf/.docx via PyMuPDF) e retorna um dashboard com contagem de palavras, distribuição gramatical (POS), frequência de termos, reconhecimento de entidades (NER), índice de legibilidade Gulpease e tempo estimado de leitura. Os resultados são visualizados com Chart.js e podem ser exportados como PDF via FPDF. Suporta textos em português e inglês com detecção automática de idioma.",
-            "category": "IA e NLP",
-            "year": "2025",
-            "status": "Concluído",
-            "thumbnail": "https://github.com/DanielDPereira/PalavrometrIA/blob/main/PalavrometrIA%20GIF.gif?raw=true",
-            "images": [
-                "https://github.com/DanielDPereira/PalavrometrIA/blob/main/PalavrometrIA%20GIF.gif?raw=true"
-            ],
-            "technologies": [
-                "Python",
-                "Flask",
-                "SpaCy",
-                "PyMuPDF",
-                "BeautifulSoup",
-                "JavaScript",
-                "Chart.js"
-            ],
-            "links": [
-                {
-                    "label": "Repositório",
-                    "url": "https://github.com/DanielDPereira/PalavrometrIA"
-                },
-                {
-                    "label": "Post LinkedIn",
-                    "url": "https://www.linkedin.com/posts/daniel-dias-pereira-40219425b_inteligaeanciaartificial-ia-pln-activity-7390191978845560832-YZrR/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAD_rskIBOR5Xc7stS6r5cqLhjkPNOO6Tqjo"
+                    "url": "https://github.com/DanielDPereira/CRUD-users-JavaFX"
                 }
             ]
         },
@@ -606,6 +866,10 @@
             "description": "Gerador de QR Code 100% client-side que cria códigos estáticos, gratuitos e sem expiração diretamente no navegador, sem envio de dados a servidores externos.",
             "longDescription": "Aplicação web leve que utiliza a biblioteca qrcode.js para codificar URLs diretamente no QR Code, eliminando qualquer dependência de backend. O projeto prioriza privacidade e simplicidade: basta inserir o link, gerar o código e baixar a imagem. Apresenta interface limpa e responsiva com feedback visual imediato.",
             "category": "Ferramenta web",
+            "filterCategories": [
+                "Web",
+                "Ferramentas"
+            ],
             "year": "2025",
             "status": "Concluído",
             "thumbnail": "./assets/imagens/ThumbProjetos/qr-code-generator/QrCodeJS.png",
@@ -634,10 +898,44 @@
             ]
         },
         {
+            "title": "Cálculos com Datas",
+            "description": "Calculadora web para calcular diferenças entre datas ou a distância em dias a partir da data atual, com interface simples e responsiva.",
+            "longDescription": "Projeto desenvolvido com foco no estudo prático de manipulação de datas em JavaScript puro. A ferramenta permite ao usuário calcular o número de dias entre duas datas ou a distância de uma data em relação ao dia atual, exibindo o resultado de forma clara e imediata. Exercita conceitos de DOM, eventos e o objeto Date nativo do JS.",
+            "category": "Ferramenta web",
+            "filterCategories": [
+                "Web",
+                "Ferramentas"
+            ],
+            "year": "2023",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/calculos-com-datas/ProjetoDatas.png",
+            "images": [
+                "./assets/imagens/ThumbProjetos/calculos-com-datas/ProjetoDatas.png"
+            ],
+            "technologies": [
+                "JavaScript",
+                "HTML",
+                "CSS"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/Calculos_com_datas"
+                },
+                {
+                    "label": "Demonstração",
+                    "url": "https://danieldpereira.github.io/Calculos_com_datas/"
+                }
+            ]
+        },
+        {
             "title": "Passeio do Cavalo",
             "description": "Implementação em Python do clássico problema do Passeio do Cavalo, que percorre todas as casas de um tabuleiro de xadrez 8×8 sem repetição.",
             "longDescription": "Solução algorítmica para o problema combinatório do Passeio do Cavalo utilizando backtracking com a heurística de Warnsdorff, que prioriza movimentos para casas com menos opções futuras. O programa exibe o trajeto em tempo real por meio de uma animação ASCII, evidenciando a lógica de busca e otimização aplicada.",
             "category": "Algoritmos",
+            "filterCategories": [
+                "Ferramentas"
+            ],
             "year": "2024",
             "status": "Concluído",
             "thumbnail": "https://github.com/DanielDPereira/PasseioDoCavalo/blob/main/Passeio%20do%20Cavalo%20GIF.gif?raw=true",
@@ -657,37 +955,13 @@
             ]
         },
         {
-            "title": "Portfólio Pessoal",
-            "description": "Site de portfólio desenvolvido do zero com HTML, CSS e JavaScript para apresentar minha trajetória, habilidades técnicas e projetos de forma profissional.",
-            "longDescription": "Projeto de apresentação profissional construído com foco em clareza visual, performance e comunicação. Conta com seções de experiência, habilidades e projetos, além de carregamento dinâmico de dados via JSON. O portfólio está em evolução contínua, incorporando melhorias de design e novas funcionalidades conforme o avanço na carreira.",
-            "category": "Portfólio",
-            "year": "2025",
-            "status": "Em evolução",
-            "thumbnail": "./assets/imagens/ThumbProjetos/portfolio-pessoal/PortfólioPrint.png",
-            "images": [
-                "./assets/imagens/ThumbProjetos/portfolio-pessoal/PortfólioPrint.png"
-            ],
-            "technologies": [
-                "HTML",
-                "CSS",
-                "JavaScript"
-            ],
-            "links": [
-                {
-                    "label": "Repositório",
-                    "url": "https://github.com/DanielDPereira/danieldias.py"
-                },
-                {
-                    "label": "Demonstração",
-                    "url": "https://danieldpereira.github.io/danieldias.py/"
-                }
-            ]
-        },
-        {
             "title": "Site de Vagas BTG Pactual",
             "description": "Portal de vagas de emprego desenvolvido em equipe durante o Bootcamp da Inteli, com foco em experiência de navegação e organização ágil por sprints.",
             "longDescription": "Projeto colaborativo entregue no Bootcamp da Inteli em parceria com o BTG Pactual. O site apresenta oportunidades de carreira com filtragem e navegação intuitiva, foi construído com HTML, CSS e JavaScript e gerenciado com metodologia Scrum. A experiência consolidou competências em trabalho em equipe, prototipação rápida e entrega iterativa.",
             "category": "Bootcamp",
+            "filterCategories": [
+                "Web"
+            ],
             "year": "2023",
             "status": "Concluído",
             "thumbnail": "./assets/imagens/ThumbProjetos/bootcamp-btg/ProjetoBTG.png",
@@ -712,42 +986,161 @@
             ]
         },
         {
-            "title": "Cálculos com Datas",
-            "description": "Calculadora web para calcular diferenças entre datas ou a distância em dias a partir da data atual, com interface simples e responsiva.",
-            "longDescription": "Projeto desenvolvido com foco no estudo prático de manipulação de datas em JavaScript puro. A ferramenta permite ao usuário calcular o número de dias entre duas datas ou a distância de uma data em relação ao dia atual, exibindo o resultado de forma clara e imediata. Exercita conceitos de DOM, eventos e o objeto Date nativo do JS.",
-            "category": "Ferramenta web",
-            "year": "2023",
-            "status": "Concluído",
-            "thumbnail": "./assets/imagens/ThumbProjetos/calculos-com-datas/ProjetoDatas.png",
+            "title": "Portfólio Pessoal",
+            "description": "Site de portfólio desenvolvido do zero com HTML, CSS e JavaScript para apresentar minha trajetória, habilidades técnicas e projetos de forma profissional.",
+            "longDescription": "Projeto de apresentação profissional construído com foco em clareza visual, performance e comunicação. Conta com seções de experiência, habilidades e projetos, além de carregamento dinâmico de dados via JSON. O portfólio está em evolução contínua, incorporando melhorias de design e novas funcionalidades conforme o avanço na carreira.",
+            "category": "Portfólio",
+            "filterCategories": [
+                "Web"
+            ],
+            "year": "2025",
+            "status": "Em evolução",
+            "thumbnail": "./assets/imagens/ThumbProjetos/portfolio-pessoal/PortfólioPrint.png",
             "images": [
-                "./assets/imagens/ThumbProjetos/calculos-com-datas/ProjetoDatas.png"
+                "./assets/imagens/ThumbProjetos/portfolio-pessoal/PortfólioPrint.png"
             ],
             "technologies": [
-                "JavaScript",
                 "HTML",
-                "CSS"
+                "CSS",
+                "JavaScript"
             ],
             "links": [
                 {
                     "label": "Repositório",
-                    "url": "https://github.com/DanielDPereira/Calculos_com_datas"
+                    "url": "https://github.com/DanielDPereira/danieldpereira.github.io"
                 },
                 {
                     "label": "Demonstração",
-                    "url": "https://danieldpereira.github.io/Calculos_com_datas/"
+                    "url": "https://danieldpereira.github.io/"
                 }
             ]
+        },
+        {
+            "title": "Sinapse — Base de Requisitos e Conhecimento (API 4º Sem.)",
+            "description": "Plataforma para organizar requisitos de software em backlog hierárquico (épico, feature, PBI), com base de conhecimento e IA local. Projeto Integrador com a PRO4TECH.",
+            "longDescription": "Projeto Integrador (API) do 4º semestre de ADS na Fatec SJC, desenvolvido pelo Grupo Galáticos para a PRO4TECH. O Sinapse centraliza requisitos e conhecimento de fábricas de software: backlog hierárquico, documentos indexados, busca semântica e conversa com IA local (Ollama) com governança e privacidade. Stack com React 19, Node.js, Python e PostgreSQL com pgvector. Atuação como Product Owner.",
+            "category": "Projeto Acadêmico",
+            "filterCategories": [
+                "Web",
+                "IA",
+                "API"
+            ],
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/api-4-semestre/backlog.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/api-4-semestre/projetos.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/backlog.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/qualidade-pbi.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/decisoes.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/documentos.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/analise-repositorio.jpg",
+                "./assets/imagens/ThumbProjetos/api-4-semestre/chat.jpg"
+            ],
+            "technologies": [
+                "React",
+                "Node.js",
+                "Python",
+                "PostgreSQL",
+                "pgvector",
+                "Ollama",
+                "Scrum"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/API-4"
+                }
+            ],
+            "group": "fatec"
+        },
+        {
+            "title": "Mapa de Oportunidade para Crédito Inclusivo (API 3º Sem.)",
+            "description": "Plataforma de análise de crédito com dados públicos do Banco Central: mapa do Brasil por score de oportunidade, simulação Monte Carlo e assistente de IA. Projeto Integrador com a DM.",
+            "longDescription": "Projeto Integrador (API) do 3º semestre de ADS na Fatec SJC, em parceria com a DM (cartões de crédito). O desafio era identificar, usando exclusivamente dados públicos do Banco Central, regiões com oportunidade para ampliar o acesso ao crédito. A solução entrega dashboard com mapa do Brasil e ranking por Score IOI, indicadores de inadimplência e saldo de crédito, simulação Monte Carlo de cenários de ROI e um assistente de IA (Groq) para consultas em linguagem natural. Frontend React, backend NestJS e serviço de dados/IA em FastAPI. Atuação como Product Owner.",
+            "category": "Projeto Acadêmico",
+            "filterCategories": [
+                "Web",
+                "IA",
+                "Dados",
+                "API"
+            ],
+            "year": "2026",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/api-3-semestre/dashboard.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/api-3-semestre/dashboard.jpg",
+                "./assets/imagens/ThumbProjetos/api-3-semestre/monte-carlo.jpg",
+                "./assets/imagens/ThumbProjetos/api-3-semestre/simulacao.jpg",
+                "./assets/imagens/ThumbProjetos/api-3-semestre/assistente-ia.jpg"
+            ],
+            "technologies": [
+                "React",
+                "NestJS",
+                "FastAPI",
+                "Python",
+                "Groq",
+                "Scrum"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/API-3"
+                }
+            ],
+            "group": "fatec"
+        },
+        {
+            "title": "PDI — Plano de Desenvolvimento Individual (API 2º Sem.)",
+            "description": "Aplicação Java Desktop com banco de dados para centralizar a gestão de PDIs do RH, substituindo planilhas avulsas. Projeto Integrador com a empresa Youtan.",
+            "longDescription": "Projeto Integrador (API) do 2º semestre de ADS na Fatec SJC, em parceria com a Youtan. O RH gerenciava os Planos de Desenvolvimento Individual em planilhas avulsas, sem histórico consolidado nem métricas. A solução é uma aplicação Java Desktop (JavaFX) com MySQL que cadastra usuários e PDIs, acompanha metas e gera relatórios, entregue em sprints com backlog priorizado, DoR/DoD e metodologia Scrum. Atuação como Team Developer.",
+            "category": "Projeto Acadêmico",
+            "filterCategories": [
+                "Desktop",
+                "API"
+            ],
+            "year": "2025",
+            "status": "Concluído",
+            "thumbnail": "./assets/imagens/ThumbProjetos/api-2-semestre/dashboard.jpg",
+            "images": [
+                "./assets/imagens/ThumbProjetos/api-2-semestre/login.jpg",
+                "./assets/imagens/ThumbProjetos/api-2-semestre/dashboard.jpg",
+                "./assets/imagens/ThumbProjetos/api-2-semestre/pdis.jpg",
+                "./assets/imagens/ThumbProjetos/api-2-semestre/objetivos.jpg",
+                "./assets/imagens/ThumbProjetos/api-2-semestre/usuarios.jpg",
+                "./assets/imagens/ThumbProjetos/api-2-semestre/perfil.jpg"
+            ],
+            "technologies": [
+                "Java",
+                "JavaFX",
+                "MySQL",
+                "Scrum"
+            ],
+            "links": [
+                {
+                    "label": "Repositório",
+                    "url": "https://github.com/DanielDPereira/API-2"
+                }
+            ],
+            "group": "fatec"
         },
         {
             "title": "Sistema de gestão de atestados e avaliação Scrum",
             "description": "Plataforma web completa para gerenciamento de atestados médicos e avaliação de equipes Scrum, desenvolvida como Projeto Integrador (API) no 1º semestre de ADS na Fatec.",
             "longDescription": "Aplicação fullstack desenvolvida em equipe com metodologia Scrum, composta por frontend em HTML, CSS e JavaScript e backend em Python/Flask. O sistema permite que alunos enviem e acompanhem atestados médicos e que funcionários os aprovem ou rejeitem. Conta ainda com um módulo de avaliação 360° para equipes ágeis, cadastro de times, geração de relatórios de desempenho e controle de acesso por perfis. O projeto foi entregue em três sprints com backlog priorizado e protótipo em Figma.",
-            "category": "Projeto acadêmico",
-            "year": "2023",
+            "category": "Projeto Acadêmico",
+            "filterCategories": [
+                "Web",
+                "API"
+            ],
+            "year": "2025",
             "status": "Concluído",
             "thumbnail": "./assets/imagens/ThumbProjetos/api-1-semestre/API1Semestre.png",
             "images": [
-                "./assets/imagens/ThumbProjetos/api-1-semestre/API1Semestre.png"
+                "./assets/imagens/ThumbProjetos/api-1-semestre/API1Semestre.png",
+                "./assets/imagens/ThumbProjetos/api-1-semestre/formulario-atestado.jpg",
+                "./assets/imagens/ThumbProjetos/api-1-semestre/historico-atestados.jpg",
+                "./assets/imagens/ThumbProjetos/api-1-semestre/gerenciamento-scrum.jpg"
             ],
             "technologies": [
                 "Python",
@@ -762,7 +1155,16 @@
                     "label": "Repositório",
                     "url": "https://github.com/DanielDPereira/API-1"
                 }
-            ]
+            ],
+            "group": "fatec"
         }
-    ]
+    ],
+    "featuredCertificate": {
+        "title": "CTFL — ISTQB® Certified Tester Foundation Level",
+        "issuer": "BSTQB — Brazilian Software Testing Qualifications Board",
+        "date": "2026-09-14",
+        "credentialId": "26-CTFL-16076-BR",
+        "description": "Certificação internacional de fundamentos de teste de software, que cobre técnicas de teste, gestão de testes e qualidade de software.",
+        "url": "https://bcr.bstqb.org.br/validate/26-CTFL-16076-BR"
+    }
 }

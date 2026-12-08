@@ -3,6 +3,7 @@ import { safeText } from '../utils/text.js';
 
 let currentProject = null;
 let currentSlide = 0;
+let slideDirection = 'none';
 
 function getCurrentProjectImages() {
   if (!currentProject) return [];
@@ -44,7 +45,7 @@ function updateSlider() {
     `
     : '';
 
-  slider.innerHTML = `<div class="slides-wrap">${imageSlides}</div>${controls}`;
+  slider.innerHTML = `<div class="slides-wrap" data-direction="${slideDirection}">${imageSlides}</div>${controls}`;
 
   const previousButton = document.getElementById('slide-prev');
   const nextButton = document.getElementById('slide-next');
@@ -60,7 +61,9 @@ function updateSlider() {
 
   dots.forEach((dot) => {
     dot.addEventListener('click', () => {
-      currentSlide = Number(dot.getAttribute('data-slide-index'));
+      const target = Number(dot.getAttribute('data-slide-index'));
+      slideDirection = target === currentSlide ? 'none' : target > currentSlide ? 'next' : 'prev';
+      currentSlide = target;
       updateSlider();
     });
   });
@@ -70,6 +73,7 @@ export function moveSlide(direction) {
   const images = getCurrentProjectImages();
   if (images.length <= 1) return;
 
+  slideDirection = direction > 0 ? 'next' : 'prev';
   currentSlide = (currentSlide + direction + images.length) % images.length;
   updateSlider();
 }
@@ -86,6 +90,7 @@ export function openProjectModal(project) {
   if (!project) return;
   currentProject = project;
   currentSlide = 0;
+  slideDirection = 'none';
 
   const modal = document.getElementById('project-modal');
   const modalTitle = document.getElementById('modal-title');
